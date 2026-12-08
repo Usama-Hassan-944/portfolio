@@ -48,6 +48,7 @@
       const tpl=document.getElementById('spot-'+state.project);
       if(tpl)master.replaceChildren(tpl.content.cloneNode(true));else master.innerHTML=defaults;
       rendered=state.project;
+      master.scrollTop=0;
     }
     if(announce)status.textContent='Selected project: '+master.querySelector('h2').textContent;
   }
@@ -73,5 +74,15 @@
     if(state.view!==b.dataset.view){state.view=b.dataset.view;save('push');render();}
   }));
   addEventListener('popstate',()=>{state=get();render(true)});
+  master.addEventListener('click', event=>{
+    if(!event.target.closest('.spot-return'))return;
+    event.preventDefault();
+    const target=cards.find(c=>c.dataset.project===state.project && !c.hidden) || document.querySelector('#catalogue-title');
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'center',behavior:'auto'});
+  });
   render();
+  if(location.hash==='#spotlight' && matchMedia('(max-width: 690px)').matches){
+    requestAnimationFrame(()=>master.scrollIntoView({block:'start',behavior:'auto'}));
+  }
 })();

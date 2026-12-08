@@ -1,0 +1,104 @@
+{
+  "nexus": {
+    "src": "media/nexus-shooting-objectives.mp4",
+    "poster": "media/nexus-shooting-objectives.webp",
+    "ratio": "16/9",
+    "title": "Nexus Arcade: Shooting Arena excerpt"
+  },
+  "features": {
+    "nexus-arcade": [
+      {
+        "src": "media/nexus-shooting-setup.mp4",
+        "poster": "media/nexus-shooting-setup.webp",
+        "title": "Shooting Arena: setup and weapon pickup",
+        "ratio": "16/9",
+        "id": "shooting-setup",
+        "description": "The clip shows the scan prompt, difficulty selection, and weapon pickup. It doesn’t demonstrate every grab method.",
+        "caption": "Silent gameplay excerpt"
+      },
+      {
+        "src": "media/nexus-shooting-objectives.mp4",
+        "poster": "media/nexus-shooting-objectives.webp",
+        "title": "Shooting Arena: objectives and live scores",
+        "ratio": "16/9",
+        "id": "shooting-objectives",
+        "description": "Targets take damage while the timer and scoring interface update. The clip shows the player-facing feedback, not the underlying scoring logic.",
+        "caption": "Silent gameplay excerpt"
+      },
+      {
+        "src": "media/nexus-championship-results.mp4",
+        "poster": "media/nexus-championship-results.webp",
+        "title": "Championship: round results",
+        "ratio": "16/9",
+        "id": "championship-results",
+        "description": "Watch the results screen and high-scorer display for one round. The clip doesn’t show the full six-round multiplayer event.",
+        "caption": "Silent gameplay excerpt"
+      },
+      {
+        "src": "media/nexus-boxing-onboarding.mp4",
+        "poster": "media/nexus-boxing-onboarding.webp",
+        "title": "Boxing: onboarding and padwork",
+        "ratio": "16/9",
+        "id": "boxing-onboarding",
+        "description": "The first training level shows the coach, target feedback and the flow from tutorial to padwork.",
+        "caption": "Silent gameplay excerpt"
+      },
+      {
+        "src": "media/nexus-boxing-progression.mp4",
+        "poster": "media/nexus-boxing-progression.webp",
+        "title": "Boxing: progression to the next level",
+        "ratio": "16/9",
+        "id": "boxing-progression",
+        "description": "The completion screen shows scoring and the option to continue to the next level.",
+        "caption": "Silent gameplay excerpt"
+      },
+      {
+        "src": "media/nexus-bowling-throw-reset.mp4",
+        "poster": "media/nexus-bowling-throw-reset.webp",
+        "title": "Bowling: grab, throw and reset",
+        "ratio": "16/9",
+        "id": "bowling-throw-reset",
+        "description": "The clip shows the ball pickup, throw, score display and reset. Dynamic multiplayer lane assignment is explained in the case study.",
+        "caption": "Silent gameplay excerpt"
+      }
+    ],
+    "animalia": [
+      {
+        "src": "media/animalia-deck-interface.mp4",
+        "poster": "media/animalia-deck-interface.webp",
+        "title": "Animalia: deck-building interface",
+        "ratio": "16/9",
+        "description": "A look at the game’s deck screen. My confirmed contribution is the UI and its integration, not the deck rules.",
+        "id": "animalia-deck-interface",
+        "caption": "Gameplay excerpt"
+      },
+      {
+        "src": "media/animalia-match-interface.mp4",
+        "poster": "media/animalia-match-interface.webp",
+        "title": "Animalia: match interface",
+        "ratio": "16/9",
+        "description": "The card interface in a live match. I built the UI and multiplayer integration around an existing card-game framework; this isn’t a claim that I authored card abilities.",
+        "id": "animalia-match-interface",
+        "caption": "Gameplay excerpt"
+      }
+    ],
+    "maze": [
+      {
+        "src": "media/maze-encounter.mp4",
+        "poster": "media/maze-encounter.webp",
+        "title": "Maze: player controls and enemy encounter",
+        "ratio": "9/16",
+        "description": "Genuine gameplay showing the physics-driven player and enemy encounters. The implementation notes explain the navigation and detection logic.",
+        "id": "maze-encounter",
+        "caption": "Gameplay excerpt"
+      }
+    ]
+  },
+  "reel": {
+    "src": "media/gameplay-reel.mp4",
+    "poster": "media/gameplay-reel.webp",
+    "title": "Gameplay across four projects",
+    "ratio": "16/9",
+    "description": "Nexus Arcade, Animalia, Maze, and Ophelia. Silent gameplay previews."
+  }
+}

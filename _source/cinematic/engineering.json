@@ -1,0 +1,164 @@
+[
+  {
+    "title": "Gameplay & physics",
+    "description": "How a player’s input becomes a movement, a throw or a path through the world.",
+    "entries": [
+      {
+        "slug": "skid-rush",
+        "proof": "Built the drift controller from scratch, then carried it across five modes with distinct driving rules."
+      },
+      {
+        "slug": "nexus-arcade",
+        "proof": "Built a physics-based bowling controller around the ball grab, throw and lane.",
+        "anchor": "bowling-throw-reset"
+      },
+      {
+        "slug": "ball-bash",
+        "proof": "Co-developed touch drawing that creates runtime meshes to steer or block physics-driven balls."
+      }
+    ],
+    "filter": "Gameplay"
+  },
+  {
+    "title": "Multiplayer & network state",
+    "description": "What must stay consistent between players, from getting into the room to playing the next turn.",
+    "entries": [
+      {
+        "slug": "animalia",
+        "proof": "Built the Photon Fusion multiplayer architecture and connected it to the customized card-game framework and game UI.",
+        "anchor": "animalia-match-interface"
+      },
+      {
+        "slug": "texas-holdem",
+        "proof": "Co-developed turn-based betting and worked on live table synchronization, rooms and sessions for up to six players."
+      }
+    ],
+    "filter": "Multiplayer"
+  },
+  {
+    "title": "AI & simulation",
+    "description": "Agents that navigate, make decisions or recover usable state after interruption.",
+    "entries": [
+      {
+        "slug": "emergency-ops",
+        "proof": "Restored checkout positions and basket contents after a restart so customers could resume the supermarket simulation."
+      },
+      {
+        "slug": "maze",
+        "proof": "Built enemy behaviors using state machines, NavMesh, proximity and line-of-sight detection.",
+        "anchor": "maze-encounter"
+      },
+      {
+        "slug": "twet",
+        "proof": "Built turn-based decision-making for AI players in mixed human and AI teams."
+      }
+    ],
+    "filter": "AI"
+  },
+  {
+    "title": "Mixed reality & spatial interaction",
+    "description": "Physical-room context can shape gameplay without requiring everyone to play in the same space.",
+    "entries": [
+      {
+        "slug": "nexus-arcade",
+        "proof": "Built walk-through MR/VR shooting booths, client-relative multiplayer representation and room-aware animal navigation using room data and NavMesh."
+      }
+    ],
+    "filter": "Mixed reality"
+  },
+  {
+    "title": "Procedural & data-driven systems",
+    "description": "Separate progression and content from fixed level objects and duplicate scenes.",
+    "entries": [
+      {
+        "slug": "skid-rush",
+        "proof": "Built procedural road generation, weighted spawning and C# data-driven progression for up to 1,000 levels."
+      },
+      {
+        "slug": "emergency-ops",
+        "proof": "Built command-based tasks and JSON-driven workflows, and shared one core across 10 additive Unity scenes."
+      }
+    ],
+    "filter": "Procedural"
+  },
+  {
+    "title": "Online services & live operations",
+    "description": "Live events, persistent progress and social features that extend beyond an individual session.",
+    "entries": [
+      {
+        "slug": "thunder-horse-racing",
+        "proof": "Built events and championships across four multiplayer modes and worked on AWS-backed services, persistent progression and online UI."
+      },
+      {
+        "slug": "nexus-arcade",
+        "proof": "Built six-round championship updates and global score features, along with in-game Meta invitations and messaging.",
+        "anchor": "championship-results"
+      },
+      {
+        "slug": "can-you-retire",
+        "proof": "Adapted Firebase authentication and persistence for WebGL, supporting admin/player roles and private browser sessions."
+      }
+    ],
+    "filter": "Live services"
+  },
+  {
+    "title": "UI, UX implementation & onboarding",
+    "description": "Put gameplay rules and network state within reach through interfaces and interactive instruction.",
+    "entries": [
+      {
+        "slug": "animalia",
+        "proof": "Developed the complete game UI and interactive tutorial around the existing CCG framework."
+      },
+      {
+        "slug": "nexus-arcade",
+        "proof": "Built contextual Shooting Arena landing pages and interactive Boxing lessons with sound feedback and multiple trainer difficulties."
+      }
+    ]
+  },
+  {
+    "title": "Lighting & environment setup",
+    "description": "Light scenes while keeping the gameplay and its reusable systems separate.",
+    "entries": [
+      {
+        "slug": "emergency-ops",
+        "proof": "Set up environment lighting for the simulation while using a shared gameplay core across the game’s additive scenes."
+      },
+      {
+        "slug": "maze",
+        "proof": "Handled lighting in the game’s maze environments."
+      }
+    ]
+  },
+  {
+    "title": "Timeline, cinematics & animation",
+    "description": "Integrate scene-specific sequences and animation with interactive gameplay.",
+    "entries": [
+      {
+        "slug": "emergency-ops",
+        "proof": "Created scene-specific cutscenes with Unity Timeline rather than treating them as one shared sequence."
+      },
+      {
+        "slug": "maze",
+        "proof": "Integrated animation with gameplay alongside an inventory, power-ups and a physics-driven player controller."
+      }
+    ]
+  },
+  {
+    "title": "Optimization & stability",
+    "description": "Improve runtime behavior without claiming benchmarks that weren’t recorded.",
+    "entries": [
+      {
+        "slug": "thunder-horse-racing",
+        "proof": "Optimized racing AI and opponent behavior."
+      },
+      {
+        "slug": "maze",
+        "proof": "Handled performance optimization as well as lighting and gameplay integration."
+      },
+      {
+        "slug": "rock-paper-scissors-io",
+        "proof": "Worked on stability and runtime optimization for the mobile game."
+      }
+    ]
+  }
+]

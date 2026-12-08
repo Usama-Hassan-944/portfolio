@@ -25,6 +25,12 @@
   const isEnabled = () => !paused && !reduced.matches;
   const isRunning = () => isEnabled() && !document.hidden;
   const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  // Viewport-relative cues finish before the visitor reaches the primary content.
+  // The shorter track also works for chapters several screens tall on mobile.
+  function ease(value) {
+    const p = clamp(value, 0, 1);
+    return p * p * (3 - 2 * p);
+  }
 
   function requestFrame() {
     if (frame === null && isRunning() && visible.size) frame = requestAnimationFrame(render);
@@ -55,12 +61,23 @@
         const { top, height } = chapter.getBoundingClientRect();
         const progress = clamp((viewport - top) / (viewport + height), 0, 1);
         const center = clamp((viewport / 2 - top - height / 2) / ((viewport + height) / 2), -1, 1);
-        return { chapter, progress, center };
+        const entry = clamp((viewport - top) / (viewport * 0.8), 0, 1);
+        const departure = ease((viewport * 0.24 - top - height) / (viewport * 0.24));
+        return { chapter, progress, center, entry, departure };
       });
-      for (const { chapter, progress, center } of positions) {
-        chapter.style.setProperty('--progress', progress.toFixed(4));
-        // Mobile gets reduced parallax even when CSS reuses the desktop geometry.
-        chapter.style.setProperty('--center', (center * (compact.matches ? 0.45 : 1)).toFixed(4));
+      for (const { chapter, progress, center, entry, departure } of positions) {
+        const attenuation = compact.matches ? 0.44 : 1;
+        const put = (key, value) => chapter.style.setProperty(key, value.toFixed(4));
+        put('--progress', progress);
+        put('--center', center * attenuation);
+        put('--depth', attenuation);
+        put('--entry', ease(entry));
+        put('--entry-late', ease((entry - 0.18) / 0.82));
+        put('--exit', departure);
+        // These clocks are independent, including their phase, not just their distance.
+        put('--near', (ease(progress) * 2 - 1) * attenuation);
+        put('--mid', center * attenuation);
+        put('--far', (ease(0.12 + progress * 0.7) * 2 - 1) * attenuation);
       }
     }
     // Handhelds keep the reversible scroll treatment but omit perpetual ambient animation.
@@ -111,8 +128,7 @@
     for (const toggle of toggles) {
       toggle.hidden = reduced.matches;
       toggle.setAttribute('aria-pressed', String(paused));
-      const label = toggle.querySelector('[data-motion-label]') || toggle;
-      if (label) label.textContent = paused ? 'Resume motion' : 'Pause motion';
+
     }
     invalidate();
   }

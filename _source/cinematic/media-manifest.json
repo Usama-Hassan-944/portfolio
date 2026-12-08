@@ -9,28 +9,8 @@
       "title": "Nexus Arcade",
       "artwork": "media/nexus-arcade.webp",
       "artworkSource": "Verified frame from public Nexus Arcade gameplay",
-      "video": "media/nexus-arcade.mp4",
-      "status": "Full original MP4, embedded natively in production; local encode for verification.",
-      "bytes": 11109808,
-      "durationSeconds": 119.98,
-      "streams": [
-        {
-          "codec_name": "h264",
-          "profile": "High",
-          "width": 1024,
-          "height": 576,
-          "pix_fmt": "yuv420p"
-        },
-        {
-          "codec_name": "aac",
-          "profile": "LC"
-        }
-      ],
-      "faststart": true,
-      "productionSources": [
-        "https://cdn.jsdelivr.net/gh/Usama-Hassan-944/portfolio-legacy@133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Nexus_Arcade.mp4",
-        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Nexus_Arcade.mp4"
-      ]
+      "status": "On-site silent excerpts only. See publish-media.json for public assets.",
+      "faststart": true
     },
     {
       "slug": "emergency-ops",

@@ -3,29 +3,36 @@
     {
       "title": "Nexus Arcade",
       "contributions": [
-        "Developed Shooting Arena, Ten Pin Bowling and Boxing for single-player, online multiplayer and co-located multiplayer.",
-        "Built gameplay controllers from scratch, including weapon controllers for pistols, SMGs, rifles and snipers, and a physics-based bowling ball controller.",
-        "Implemented dynamic bowling lane allocation and synchronization based on connected clients rather than predefined slots.",
-        "Developed MR-to-VR and VR-to-MR portals with physical and virtual walkthroughs.",
-        "Developed boxing coach, lesson-based tutorials, training, combat and ranking systems.",
-        "Implemented Photon Fusion networking, voice chat and Meta Avatar synchronization.",
-        "Integrated Meta social features, friends, custom room invites, notifications and messaging, along with live events, championships and global leaderboards."
+        "Built Shooting Arena’s weapon controllers from scratch, including pistols, SMGs, rifles and sniper rifles, plus objectives, rewards for the player who landed the final hit on an objective, per-game and overall player data tracking, and contextual landing pages.",
+        "Built physical walk-through portals that take a player from mixed reality into a virtual shooting booth and back, with the player’s change visible to others at runtime.",
+        "Implemented cross-game multiplayer spatial representation: each client prioritizes its player’s own real-world placement and represents other players through Photon Fusion, whether they are in the same room or playing remotely.",
+        "Developed Shooting Arena, Ten Pin Bowling and Boxing for solo, online and co-located multiplayer.",
+        "Implemented four selectable hand interactions for Shooting Arena: distance hand grab, close hand grab, pinch grab and palm grab.",
+        "Built multiplayer booth allocation for up to four portals, weapon ownership, Meta Avatar synchronization over Fusion, voice through Fusion Voice, multiplayer chat and associated gameplay synchronization.",
+        "Implemented deep-link joining for online and co-located rooms, plus in-game invites sent to Meta friends through native Meta Social messaging. Integrated friends, custom invites, notifications and messaging.",
+        "Built room-aware AI that uses room data and NavMesh to spawn small virtual animals and let them roam within the player’s physical room.",
+        "Built live and multiplayer championships, including a six-round event with real players, tracked objectives and stats, runtime championship updates and worldwide high-scorer updates for each round.",
+        "Integrated Meta Socials data, global leaderboards and events. Implemented in-game gifts for high scorers and winners, worked with rules for real-world prizes, and managed the game’s player community on Discord.",
+        "Built a custom physics-based bowling ball controller and allocated lanes dynamically based on connected clients instead of predefined slots, synchronizing lane state through Fusion.",
+        "Developed the boxing coach, training, combat and ranking systems, with interactive tutorials for new moves and levels, sound feedback and trainers of varying difficulty."
       ],
       "stack": [
         "Unity",
         "C#",
         "Photon Fusion",
+        "Fusion Voice",
         "Meta XR SDK",
         "MR Utility Kit (MRUK)",
-        "spatial anchors",
+        "Spatial anchors",
         "Meta Avatars",
-        "Firebase Firestore"
+        "Firebase Firestore",
+        "NavMesh"
       ],
       "slug": "nexus-arcade",
       "studio": "Nexus Dev Studio",
       "platform": "Meta Quest",
       "status": "Released",
-      "summary": "I built gameplay for three arcade modes, including dynamic lane assignment for shared bowling rooms.",
+      "summary": "Shooting Arena was my main contribution to this Meta Quest arcade. I built its shooting and mixed-reality systems and also developed features for Ten Pin Bowling and Boxing.",
       "tags": [
         "Gameplay",
         "Multiplayer",
@@ -40,18 +47,47 @@
         "Player joins a shared room",
         "The game assigns an available lane",
         "Photon Fusion synchronizes lane state"
+      ],
+      "context": "Nexus Arcade brings arcade games into a physical room on Meta Quest. Shooting Arena, Ten Pin Bowling and Boxing support solo, co-located and online play. Players can share a session without being in the same physical room.",
+      "challenges": [
+        {
+          "title": "One session, different rooms",
+          "description": "Players can be side by side or in rooms with different physical limits. Each client prioritizes its own player’s actual placement and represents the other players through Photon Fusion so the experience doesn’t depend on everyone sharing the same physical layout."
+        },
+        {
+          "title": "A doorway that changes the point of view",
+          "description": "When a player walks into their assigned shooting booth, the experience switches from mixed reality to virtual reality and the player controls their avatar from the VR perspective. Other players see the representation change at runtime. Walking back returns the player to mixed reality."
+        },
+        {
+          "title": "Navigation driven by the room",
+          "description": "Rather than navigating a fixed level, small virtual animals spawn in the player’s actual room. Their roaming behavior uses room data and NavMesh navigation."
+        },
+        {
+          "title": "Keeping six rounds current",
+          "description": "The Shooting Arena championship tracked players, objectives and stats alongside runtime updates for the event and each round’s worldwide high scorer. Objective rewards went to the player who landed the final hit."
+        },
+        {
+          "title": "Multiple lanes without fixed slots",
+          "description": "The bowling lane is allocated according to who is connected, then its state is synchronized with Photon Fusion. That means a shared room can support multiple lanes without assigning players to predefined slots."
+        },
+        {
+          "title": "Boxing lessons that introduce new moves",
+          "description": "The coach combines interactive tutorials and sound feedback with trainers at different difficulty levels. Training, combat and rankings connect those lessons to progression."
+        }
       ]
     },
     {
       "title": "Emergency Ops: Drive to Rescue",
       "contributions": [
-        "Developed the complete supermarket simulation from scratch without using a prebuilt kit.",
-        "Built customer AI, item collection, checkout queues, inventory, shelf allocation and order delivery systems.",
-        "Implemented persistent AI state, including restoring customer queues and basket contents after restarting the game.",
-        "Designed flexible, command-based AI task execution and data-driven supermarket systems for adding new tasks and features.",
+        "Developed the supermarket simulation from scratch, without a prebuilt kit.",
+        "Persisted customer AI state so checkout positions and basket contents are restored after a restart.",
+        "Reused a shared gameplay core across 10 Unity environments loaded as additive scenes.",
+        "Built customer AI, item collection, checkout queues, inventory, shelf allocation and order deliveries.",
+        "Designed command-based AI tasks and JSON-driven supermarket workflows so new tasks and features could be added without rewriting the customer loop.",
         "Customized RCC controllers for cranes, fire trucks, ambulances, forklifts, extractors and other specialized vehicles.",
-        "Managed 10 environments through additive scenes with a shared gameplay core to reduce resource duplication.",
-        "Created scene-specific cutscenes using Timeline, handled lighting and integrated Apple social services, live calendars and events."
+        "Created scene-specific cutscenes in Unity Timeline.",
+        "Set up lighting for the game’s environments.",
+        "Integrated Apple social services, live calendars and events."
       ],
       "stack": [
         "Unity",
@@ -80,6 +116,17 @@
         "Customers collect items and queue at checkout",
         "The game persists queue positions and basket contents",
         "After restart, customers resume from the stored state"
+      ],
+      "context": "An iOS simulation that combines supermarket management with emergency missions involving rescue and industrial vehicles.",
+      "challenges": [
+        {
+          "title": "Picking up a checkout queue after a restart",
+          "description": "Customer progress includes both their place in line and what they have already collected. I persisted both parts of the customer state so the simulation could restore the queue and basket contents rather than restarting this activity."
+        },
+        {
+          "title": "Supporting distinct environments without duplicating the simulation",
+          "description": "Ten environments use Unity’s additive scene loading and share a core set of game systems. Each scene can still have its own Timeline cutscenes and lighting."
+        }
       ]
     },
     {
@@ -110,7 +157,18 @@
       ],
       "image": "media/skid-rush.webp",
       "external": "https://apps.apple.com/us/app/skid-rush-car-race/id6748746985",
-      "externalLabel": "App Store"
+      "externalLabel": "App Store",
+      "context": "An iOS arcade racer with five modes: One Lane, Two Lane, Time Bomb, Speed Test and AI Multiplayer. AI Multiplayer is simulated competition against AI rivals, not an online multiplayer mode.",
+      "challenges": [
+        {
+          "title": "One driving model, five sets of rules",
+          "description": "I built the car controller and drift mechanics, then implemented the separate mode rules and competitive AI rivals. Procedural roads and weighted spawning control how obstacles and pickups enter the run."
+        },
+        {
+          "title": "Level progression without separate scene objects",
+          "description": "I implemented endless and level-based progression. C# data defines up to 1,000 levels without requiring a separate GameObject for each level."
+        }
+      ]
     },
     {
       "title": "Animalia",
@@ -144,7 +202,14 @@
       "image": "media/animalia.webp",
       "video": "media/animalia.mp4",
       "external": "https://animalia.games/",
-      "externalLabel": "Official game website"
+      "externalLabel": "Official game website",
+      "context": "A multiplayer PC collectible card game where players build custom decks and use card abilities in strategic battles. My contribution was the game UI, tutorial and multiplayer layer; the project used an existing customized card-game framework.",
+      "challenges": [
+        {
+          "title": "Connecting the UI and network state to an existing card framework",
+          "description": "I built the complete game UI, interactive tutorial and Photon Fusion multiplayer architecture, then integrated them with the customized CCG framework. Deck building and ability-driven battles are game features, not claims that I built their underlying rules."
+        }
+      ]
     },
     {
       "title": "Thunder Horse Racing",
@@ -177,7 +242,14 @@
       "external": "https://www.youtube.com/watch?v=z5bg7zmzU3s",
       "externalLabel": "Gameplay on YouTube",
       "youtube": "z5bg7zmzU3s",
-      "youtubeCredit": "Sniper Game"
+      "youtubeCredit": "Sniper Game",
+      "context": "A mobile horse-racing game with competitive modes and a wider world that includes breeding horses and raising foals. My work focused on races, events, AI, tutorials and online systems.",
+      "challenges": [
+        {
+          "title": "Teaching and supporting four multiplayer modes",
+          "description": "I built mode tutorials, live events and championships across four multiplayer modes. I also optimized opponent behavior and worked on the backend integration, server hosting, progression, game state and online UI."
+        }
+      ]
     },
     {
       "title": "Can You Retire?",
@@ -205,7 +277,14 @@
         "Live services"
       ],
       "image": "media/can-you-retire.webp",
-      "video": "media/can-you-retire.mp4"
+      "video": "media/can-you-retire.mp4",
+      "context": "A 2D educational board game for the browser, inspired by Monopoly and built around turn-based, card-driven play.",
+      "challenges": [
+        {
+          "title": "Private, persistent browser sessions",
+          "description": "I built private rooms and invite codes for up to six players, then adapted Firebase authentication and persistence for WebGL so player roles and session data could be saved."
+        }
+      ]
     },
     {
       "title": "Texas Holdem",
@@ -231,14 +310,22 @@
         "Live services"
       ],
       "image": "media/texas-holdem.webp",
-      "video": "media/texas-holdem.mp4"
+      "video": "media/texas-holdem.mp4",
+      "context": "A mobile poker game for up to six players per table.",
+      "challenges": [
+        {
+          "title": "Keeping a turn-based table in sync",
+          "description": "I worked on turn-based betting logic, synchronized table state and room and session management, so the multiplayer implementation covered both play at the table and the surrounding session flow."
+        }
+      ]
     },
     {
       "title": "Maze",
       "contributions": [
         "Developed a custom physics-based player controller using PuppetMaster.",
         "Built enemy AI from scratch using state machines, NavMesh, proximity-based chasing and radar/line-of-sight detection.",
-        "Developed power-ups, gameplay interactions, inventory and animation integration.",
+        "Developed power-ups, gameplay interactions and inventory.",
+        "Integrated animation with gameplay.",
         "Handled environment lighting and performance optimization."
       ],
       "stack": [
@@ -259,7 +346,14 @@
         "AI"
       ],
       "image": "media/maze.webp",
-      "video": "media/maze.mp4"
+      "video": "media/maze.mp4",
+      "context": "A 3D maze game in which players navigate obstacles and avoid enemies with distinct detection and pursuit behaviors.",
+      "challenges": [
+        {
+          "title": "Different enemies need different detection rules",
+          "description": "I used state machines and NavMesh to implement distinct behaviors, including enemies that give chase based on proximity and sentries that detect the player with line-of-sight checks."
+        }
+      ]
     },
     {
       "title": "Ball Bash",
@@ -285,7 +379,14 @@
         "Procedural"
       ],
       "image": "media/ball-bash.webp",
-      "video": "media/ball-bash.mp4"
+      "video": "media/ball-bash.mp4",
+      "context": "A physics-based arcade prototype in which players draw paths around obstacles to guide a stream of balls toward a goal.",
+      "challenges": [
+        {
+          "title": "Turning a gesture into a physical path",
+          "description": "We generated meshes at runtime from touch drawing so a player’s marks could block, redirect or open routes for moving balls. I also worked on obstacle interactions and reward progression."
+        }
+      ]
     },
     {
       "title": "Ophelia",
@@ -309,7 +410,8 @@
         "Gameplay"
       ],
       "image": "media/ophelia.webp",
-      "video": "media/ophelia.mp4"
+      "video": "media/ophelia.mp4",
+      "context": "A first-person mystery set in interconnected castle environments, where players explore, solve puzzles and revisit clues in their inventory."
     },
     {
       "title": "Rock Paper Scissors IO",
@@ -328,7 +430,8 @@
       "summary": "I worked on gameplay, stability and runtime performance.",
       "tags": [
         "Gameplay"
-      ]
+      ],
+      "context": "A mobile game. My documented work covers gameplay, stability and runtime performance."
     },
     {
       "title": "Lost Soul District",
@@ -349,7 +452,8 @@
       "tags": [
         "Gameplay",
         "Multiplayer"
-      ]
+      ],
+      "context": "A competitive multiplayer PC shooter prototype with team formats from 1v1 through 5v5."
     },
     {
       "title": "TWET",
@@ -372,7 +476,8 @@
         "Gameplay",
         "AI",
         "Multiplayer"
-      ]
+      ],
+      "context": "A multiplayer turn-based strategy game that can populate a team with both human and AI players."
     },
     {
       "title": "F1 Racing Prototype",
@@ -394,7 +499,8 @@
       "tags": [
         "Gameplay",
         "Multiplayer"
-      ]
+      ],
+      "context": "A competitive multiplayer Formula racing prototype."
     }
   ],
   "career": [
@@ -402,7 +508,7 @@
       "studio": "Nexus Dev Studio",
       "role": "Unity Game Developer",
       "dates": "Jan 2025 – Aug 2026",
-      "description": "Built gameplay controllers, multiplayer synchronization and mixed-reality interactions for a released Meta Quest arcade.",
+      "description": "Developed Shooting Arena, Ten Pin Bowling and Boxing for a released Meta Quest arcade, including multiplayer spatial representation, walk-through portals, gameplay controllers, and live events.",
       "projects": [
         "nexus-arcade"
       ]

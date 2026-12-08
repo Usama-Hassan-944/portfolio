@@ -1,0 +1,168 @@
+/* Chapter cues extend the approved compositions, not the page layout.
+   Content is always present; artwork, lighting and chrome carry the larger motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion="on"] .chapter {
+    --entry: 1;
+    --entry-late: 1;
+    --near: 0;
+    --mid: 0;
+    --far: 0;
+    --exit: 0;
+    --depth: 1;
+  }
+
+  /* Arrival | one set of angled panels, three planes of movement. */
+  html[data-motion="on"] .arrival .hero-art {
+    transform: skewX(-16deg) translate3d(calc(var(--far) * 102px), 0, 0) scale(1.09);
+  }
+  html[data-motion="on"] .arrival .hero-ink {
+    transform: translate3d(calc(var(--ambient) * 12px + var(--mid) * 38px), 0, 0);
+    inset-inline: calc(50% - 55vw);
+  }
+  html[data-motion="on"] .arrival .slice {
+    --travel: -56px;
+    --phase: 5%;
+    transform: translate3d(0, calc(var(--near) * var(--travel)), 0) scale(1.24);
+    clip-path: inset(calc(var(--exit) * var(--phase)) 0 0);
+  }
+  html[data-motion="on"] .arrival .slice:nth-child(2) { --travel: 72px; --phase: 19%; }
+  html[data-motion="on"] .arrival .slice:nth-child(3) { --travel: -96px; --phase: 11%; }
+  html[data-motion="on"] .arrival .slice:nth-child(4) { --travel: 112px; --phase: 24%; }
+  html[data-motion="on"] .arrival .slice img {
+    transform: skewX(16deg) translate3d(calc(var(--near) * 52px), 0, 0) scale(1.12);
+  }
+
+  /* Games in Motion | curtains part over the frame; controls do not move with them. */
+  html[data-motion="on"] .motion .theater {
+    transform: translate3d(0, calc((1 - var(--entry)) * var(--depth) * 32px), 0);
+  }
+  html[data-motion="on"] .motion .theater::before,
+  html[data-motion="on"] .motion .theater::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    inset: 0 auto 55px 0;
+    width: 46%;
+    background: linear-gradient(115deg, #1a1519 68%, #35222a);
+    border-right: 1px solid #ea9a5a88;
+    pointer-events: none;
+    transform: scaleX(calc((1 - var(--entry)) * var(--depth)));
+    transform-origin: left center;
+  }
+  html[data-motion="on"] .motion .theater::after {
+    inset-inline: auto 0;
+    transform-origin: right center;
+    border-right: 0;
+    border-left: 1px solid #ea9a5a88;
+    background: linear-gradient(245deg, #1a1519 68%, #35222a);
+  }
+  html[data-motion="on"] .motion .theater:focus-within::before,
+  html[data-motion="on"] .motion .theater:focus-within::after {
+    visibility: hidden;
+  }
+  html[data-motion="on"] .motion .metrics {
+    transform: translate3d(0, calc((1 - var(--entry-late)) * var(--depth) * 20px), 0);
+  }
+
+  /* Behind the Games | portrait and border uncouple; the bio stays easy to read. */
+  html[data-motion="on"] .portrait::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    inset: -12% -6%;
+    background: radial-gradient(ellipse at 17% 60%, #a66c4235, transparent 47%);
+    transform: translate3d(calc(var(--far) * 125px), calc(var(--ambient) * 13px), 0);
+  }
+  html[data-motion="on"] .portrait-frame {
+    transform: translate3d(0, calc(var(--near) * -42px), 0);
+  }
+  html[data-motion="on"] .portrait-frame::before {
+    transform: skewX(-7deg) translate3d(calc(var(--mid) * 66px), calc(var(--near) * 31px), 0);
+  }
+  html[data-motion="on"] .portrait-frame img {
+    clip-path: inset(0 0 0 calc((1 - var(--entry)) * var(--depth) * 25%) round 7px);
+  }
+  html[data-motion="on"] .portrait .bio {
+    transform: translate3d(0, calc((1 - var(--entry-late)) * var(--depth) * 16px), 0);
+  }
+
+  /* The Collection | four slots meet at the resting baseline. */
+  html[data-motion="on"] .home-shelf .cover {
+    --lift: 39px;
+    --splay: -8px;
+    --slot: var(--entry);
+    transform: translate3d(calc((1 - var(--slot)) * var(--depth) * var(--splay)),
+      calc((1 - var(--slot)) * var(--depth) * var(--lift)), 0);
+  }
+  html[data-motion="on"] .home-shelf .cover:nth-child(2) { --lift: -22px; --splay: -4px; --slot: var(--entry-late); }
+  html[data-motion="on"] .home-shelf .cover:nth-child(3) { --lift: 24px; --splay: 4px; }
+  html[data-motion="on"] .home-shelf .cover:nth-child(4) { --lift: -30px; --splay: 8px; --slot: var(--entry-late); }
+  html[data-motion="on"] .home-shelf .cover:focus-visible { transform: none; }
+
+  /* Engineering | a moving trace, independent of the foreground links. */
+  html[data-motion="on"] .engineering .cap-strip { position: relative; isolation: isolate; }
+  html[data-motion="on"] .engineering .cap-strip::before,
+  html[data-motion="on"] .engineering .cap-strip::after {
+    content: "";
+    inset: 24% 0;
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(90deg, #8f593638, #edba7d, #95563c69);
+    mask: repeating-linear-gradient(to bottom, transparent 0 22%, #000 23% 24%, transparent 25% 48%);
+    transform-origin: right center;
+    transform: scaleX(var(--entry));
+  }
+  html[data-motion="on"] .engineering .cap-strip::after {
+    transform: scaleX(var(--entry-late));
+    transform-origin: left center;
+    inset-block: 12% 62%;
+  }
+  html[data-motion="on"] .engineering .node {
+    box-shadow: 0 0 calc(4px + var(--entry-late) * 12px) rgb(238 167 104 / calc(.08 + var(--entry-late) * .20));
+    border-color: color-mix(in srgb, #8b6245, #e8aa73 calc(var(--entry-late) * 36%));
+  }
+
+  /* Warm finale | low horizon rises behind a stable contact panel. */
+  html[data-motion="on"] .finale::after {
+    content: "";
+    position: absolute;
+    inset: 10% -6% -75%;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(ellipse at 70% 32%, #d07e3c56, #9f49332e 28%, transparent 64%);
+    transform: translate3d(calc(var(--far) * 112px),
+      calc((1 - var(--entry)) * var(--depth) * 67px + var(--ambient) * 10px), 0);
+  }
+  html[data-motion="on"] .finale .scene-inner::before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: min(32vw, 280px);
+    height: 1px;
+    inset: 0 auto auto 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, #edba7d, #edba7d00);
+    transform: scaleX(var(--entry-late));
+    transform-origin: left center;
+  }
+}
+
+@media (max-width: 640px) {
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-motion="on"] .arrival .hero-art { transform: skewX(-16deg) translate3d(calc(var(--far) * 34px), 0, 0) scale(1.06); }
+    html[data-motion="on"] .arrival .slice:nth-child(n) { --travel: 30px; --phase: 6%; }
+    html[data-motion="on"] .arrival .slice:nth-child(even) { --travel: -38px; }
+    html[data-motion="on"] .arrival .slice img { transform: skewX(16deg) scale(1.09); }
+    html[data-motion="on"] .motion .theater::before,
+    html[data-motion="on"] .motion .theater::after { visibility: hidden; }
+    html[data-motion="on"] .home-shelf .cover:nth-child(n) { --splay: 0px; }
+  }
+}
+
+/* The media query disables the UI immediately, even if a scripting preference
+   change is delivered on a later frame (for example in a background tab). */
+@media (prefers-reduced-motion: reduce) {
+  [data-motion-toggle] { display: none !important; }
+}
