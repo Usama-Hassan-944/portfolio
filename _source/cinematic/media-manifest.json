@@ -1,0 +1,237 @@
+{
+  "portrait": {
+    "file": "media/usama-hassan.webp",
+    "source": "Existing publicly displayed portrait from the prior portfolio, reduced to WebP with metadata stripped."
+  },
+  "projects": [
+    {
+      "slug": "nexus-arcade",
+      "title": "Nexus Arcade",
+      "artwork": "media/nexus-arcade.webp",
+      "artworkSource": "Verified frame from public Nexus Arcade gameplay",
+      "video": "media/nexus-arcade.mp4",
+      "status": "Full local MP4",
+      "bytes": 11109808,
+      "durationSeconds": 119.98,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "emergency-ops",
+      "title": "Emergency Ops: Drive to Rescue",
+      "artwork": "media/emergency-ops.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": null,
+      "status": "No verified gameplay clip located"
+    },
+    {
+      "slug": "skid-rush",
+      "title": "Skid Rush - Car Race",
+      "artwork": "media/skid-rush.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": null,
+      "status": "No verified gameplay clip located"
+    },
+    {
+      "slug": "animalia",
+      "title": "Animalia",
+      "artwork": "media/animalia.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": "media/animalia.mp4",
+      "status": "Full local MP4",
+      "bytes": 11557235,
+      "durationSeconds": 341.46,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "thunder-horse-racing",
+      "title": "Thunder Horse Racing",
+      "artwork": "media/thunder-horse-racing.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": null,
+      "status": "Owner-supplied YouTube embed with watch-page fallback",
+      "youtube": "z5bg7zmzU3s",
+      "uploader": "Sniper Game",
+      "watch": "https://www.youtube.com/watch?v=z5bg7zmzU3s",
+      "oEmbedConfirmed": true
+    },
+    {
+      "slug": "can-you-retire",
+      "title": "Can You Retire?",
+      "artwork": "media/can-you-retire.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": "media/can-you-retire.mp4",
+      "status": "Full local MP4",
+      "bytes": 9791878,
+      "durationSeconds": 430.15,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "texas-holdem",
+      "title": "Texas Holdem",
+      "artwork": "media/texas-holdem.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": "media/texas-holdem.mp4",
+      "status": "Full local MP4",
+      "bytes": 1047640,
+      "durationSeconds": 239.28,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "maze",
+      "title": "Maze",
+      "artwork": "media/maze.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": "media/maze.mp4",
+      "status": "Full local MP4",
+      "bytes": 6218317,
+      "durationSeconds": 185.45,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 360,
+          "height": 676,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "ball-bash",
+      "title": "Ball Bash",
+      "artwork": "media/ball-bash.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": "media/ball-bash.mp4",
+      "status": "Full local MP4",
+      "bytes": 3226621,
+      "durationSeconds": 169.3,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "ophelia",
+      "title": "Ophelia",
+      "artwork": "media/ophelia.webp",
+      "artworkSource": "Public legacy portfolio project artwork",
+      "video": "media/ophelia.mp4",
+      "status": "Full local MP4",
+      "bytes": 23414341,
+      "durationSeconds": 313.35,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC"
+        }
+      ],
+      "faststart": true
+    },
+    {
+      "slug": "rock-paper-scissors-io",
+      "title": "Rock Paper Scissors IO",
+      "artwork": null,
+      "artworkSource": "Typography cover; no verified project artwork located",
+      "video": null,
+      "status": "No verified gameplay clip located"
+    },
+    {
+      "slug": "lost-soul-district",
+      "title": "Lost Soul District",
+      "artwork": null,
+      "artworkSource": "Typography cover; no verified project artwork located",
+      "video": null,
+      "status": "No verified gameplay clip located"
+    },
+    {
+      "slug": "twet",
+      "title": "TWET",
+      "artwork": null,
+      "artworkSource": "Typography cover; no verified project artwork located",
+      "video": null,
+      "status": "No verified gameplay clip located"
+    },
+    {
+      "slug": "f1-racing-prototype",
+      "title": "F1 Racing Prototype",
+      "artwork": null,
+      "artworkSource": "Typography cover; no verified project artwork located",
+      "video": null,
+      "status": "No verified gameplay clip located"
+    }
+  ],
+  "catalogueScope": "14 documented titles. Five other standalone MP4 filenames appeared in the historical repository without contribution records; not attributed on this catalogue."
+}

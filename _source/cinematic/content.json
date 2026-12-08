@@ -1,0 +1,450 @@
+{
+  "projects": [
+    {
+      "title": "Nexus Arcade",
+      "contributions": [
+        "Developed Shooting Arena, Ten Pin Bowling and Boxing for single-player, online multiplayer and co-located multiplayer.",
+        "Built gameplay controllers from scratch, including weapon controllers for pistols, SMGs, rifles and snipers, and a physics-based bowling ball controller.",
+        "Implemented dynamic bowling lane allocation and synchronization based on connected clients rather than predefined slots.",
+        "Developed MR-to-VR and VR-to-MR portals with physical and virtual walkthroughs.",
+        "Developed boxing coach, lesson-based tutorials, training, combat and ranking systems.",
+        "Implemented Photon Fusion networking, voice chat and Meta Avatar synchronization.",
+        "Integrated Meta social features, friends, custom room invites, notifications and messaging, along with live events, championships and global leaderboards."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Photon Fusion",
+        "Meta XR SDK",
+        "MR Utility Kit (MRUK)",
+        "spatial anchors",
+        "Meta Avatars",
+        "Firebase Firestore"
+      ],
+      "slug": "nexus-arcade",
+      "studio": "Nexus Dev Studio",
+      "platform": "Meta Quest",
+      "status": "Released",
+      "summary": "I built gameplay for three arcade modes, including dynamic lane assignment for shared bowling rooms.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer",
+        "Mixed reality",
+        "Live services"
+      ],
+      "image": "media/nexus-arcade.webp",
+      "video": "media/nexus-arcade.mp4",
+      "external": "https://www.meta.com/en-gb/experiences/nexus-arcade/6962116033836064/",
+      "externalLabel": "Meta Quest Store",
+      "flow": [
+        "Player joins a shared room",
+        "The game assigns an available lane",
+        "Photon Fusion synchronizes lane state"
+      ]
+    },
+    {
+      "title": "Emergency Ops: Drive to Rescue",
+      "contributions": [
+        "Developed the complete supermarket simulation from scratch without using a prebuilt kit.",
+        "Built customer AI, item collection, checkout queues, inventory, shelf allocation and order delivery systems.",
+        "Implemented persistent AI state, including restoring customer queues and basket contents after restarting the game.",
+        "Designed flexible, command-based AI task execution and data-driven supermarket systems for adding new tasks and features.",
+        "Customized RCC controllers for cranes, fire trucks, ambulances, forklifts, extractors and other specialized vehicles.",
+        "Managed 10 environments through additive scenes with a shared gameplay core to reduce resource duplication.",
+        "Created scene-specific cutscenes using Timeline, handled lighting and integrated Apple social services, live calendars and events."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "RCC",
+        "Timeline",
+        "additive scenes",
+        "JSON",
+        "command and queue-based architecture"
+      ],
+      "slug": "emergency-ops",
+      "studio": "",
+      "platform": "iOS",
+      "status": "Released",
+      "summary": "I built a supermarket simulation from scratch that restores customers’ exact progress after a restart.",
+      "tags": [
+        "Gameplay",
+        "AI",
+        "Procedural",
+        "Live services"
+      ],
+      "image": "media/emergency-ops.webp",
+      "external": "https://apps.apple.com/uy/app/emergency-ops-drive-to-rescue/id6748608256",
+      "externalLabel": "App Store",
+      "flow": [
+        "Customers collect items and queue at checkout",
+        "The game persists queue positions and basket contents",
+        "After restart, customers resume from the stored state"
+      ]
+    },
+    {
+      "title": "Skid Rush - Car Race",
+      "contributions": [
+        "Built the car controller and drift mechanics from scratch, including competitive AI opponents for simulated multiplayer.",
+        "Implemented five gameplay modes: One Lane, Two Lane, Time Bomb, Speed Test and AI Multiplayer, with separate rules.",
+        "Developed procedural road generation, power-ups, obstacles and weighted spawning logic.",
+        "Implemented endless and level-based progression, supporting up to 1,000 levels through C# data rather than separate GameObjects.",
+        "Integrated Apple social services."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "custom controllers",
+        "adaptive AI",
+        "procedural generation"
+      ],
+      "slug": "skid-rush",
+      "studio": "",
+      "platform": "iOS",
+      "status": "Released",
+      "summary": "I built the drift controller, AI rivals and procedural roads for five distinct driving modes.",
+      "tags": [
+        "Gameplay",
+        "AI",
+        "Procedural"
+      ],
+      "image": "media/skid-rush.webp",
+      "external": "https://apps.apple.com/us/app/skid-rush-car-race/id6748746985",
+      "externalLabel": "App Store"
+    },
+    {
+      "title": "Animalia",
+      "contributions": [
+        "Developed the complete game UI and interactive gameplay tutorial.",
+        "Developed the complete multiplayer architecture using Photon Fusion.",
+        "Worked with a customized collectible card game framework, integrating gameplay, UI and network synchronization.",
+        "Worked with Zenject, UniRx, Unity Multiplay dedicated servers, PlayFab services, SQL and Addressables."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Photon Fusion",
+        "Zenject",
+        "UniRx",
+        "Unity Multiplay",
+        "PlayFab",
+        "SQL",
+        "Addressables"
+      ],
+      "slug": "animalia",
+      "studio": "Crosshair Technology / RIFT Games",
+      "platform": "PC",
+      "status": "",
+      "summary": "I built the Photon Fusion multiplayer layer, game UI and interactive tutorial around an existing card-game framework.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer",
+        "Live services"
+      ],
+      "image": "media/animalia.webp",
+      "video": "media/animalia.mp4",
+      "external": "https://animalia.games/",
+      "externalLabel": "Official game website"
+    },
+    {
+      "title": "Thunder Horse Racing",
+      "contributions": [
+        "Developed live events and championships across four multiplayer modes, and tutorials for those modes.",
+        "Optimized racing AI and opponent behavior.",
+        "Implemented localization and data-driven content, Firebase in-app notifications and third-party SDK integrations.",
+        "Worked on custom backend integration, AWS-backed services, multiplayer server hosting, persistent progression, game-state management and online UI."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Photon Fusion",
+        "Firebase",
+        "AWS",
+        "custom backend services"
+      ],
+      "slug": "thunder-horse-racing",
+      "studio": "Bleeding Edge Studio",
+      "platform": "Mobile",
+      "status": "",
+      "summary": "I built live events and tutorials for four multiplayer modes, tuned racing AI and worked on persistent online systems.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer",
+        "AI",
+        "Live services"
+      ],
+      "image": "media/thunder-horse-racing.webp",
+      "external": "https://www.youtube.com/watch?v=z5bg7zmzU3s",
+      "externalLabel": "Gameplay on YouTube",
+      "youtube": "z5bg7zmzU3s",
+      "youtubeCredit": "Sniper Game"
+    },
+    {
+      "title": "Can You Retire?",
+      "contributions": [
+        "Developed a complete 2D educational multiplayer WebGL board game from scratch, inspired by Monopoly.",
+        "Implemented card-based mechanics and turn-based multiplayer for up to six players.",
+        "Developed private rooms, invitation codes, session management and real-time chat.",
+        "Implemented admin/player authentication and persistent player and session data, including custom Firebase integration for WebGL."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Photon PUN2",
+        "Firebase",
+        "WebGL"
+      ],
+      "slug": "can-you-retire",
+      "studio": "Independent / freelance",
+      "platform": "WebGL",
+      "status": "",
+      "summary": "I built a turn-based educational board game for up to six players, with private rooms and sessions that persist.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer",
+        "Live services"
+      ],
+      "image": "media/can-you-retire.webp",
+      "video": "media/can-you-retire.mp4"
+    },
+    {
+      "title": "Texas Holdem",
+      "contributions": [
+        "Co-developed a six-player multiplayer poker game.",
+        "Worked on turn-based betting logic, synchronized game states, room and session management.",
+        "Worked with Firebase authentication, database, Google/Facebook login, text chat and voice chat."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Photon PUN2",
+        "Firebase"
+      ],
+      "slug": "texas-holdem",
+      "studio": "",
+      "platform": "Mobile",
+      "status": "",
+      "summary": "I co-developed real-time, synchronized poker for up to six players, including turn-based betting and room state.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer",
+        "Live services"
+      ],
+      "image": "media/texas-holdem.webp",
+      "video": "media/texas-holdem.mp4"
+    },
+    {
+      "title": "Maze",
+      "contributions": [
+        "Developed a custom physics-based player controller using PuppetMaster.",
+        "Built enemy AI from scratch using state machines, NavMesh, proximity-based chasing and radar/line-of-sight detection.",
+        "Developed power-ups, gameplay interactions, inventory and animation integration.",
+        "Handled environment lighting and performance optimization."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "PuppetMaster",
+        "NavMesh",
+        "physics",
+        "state machines"
+      ],
+      "slug": "maze",
+      "studio": "Crosshair Technology / RIFT Games",
+      "platform": "",
+      "status": "",
+      "summary": "I built a physics-driven player controller and distinct enemy behaviors, from proximity chasers to line-of-sight sentries.",
+      "tags": [
+        "Gameplay",
+        "AI"
+      ],
+      "image": "media/maze.webp",
+      "video": "media/maze.mp4"
+    },
+    {
+      "title": "Ball Bash",
+      "contributions": [
+        "Co-developed physics-based hypercasual gameplay with touch-based drawing and runtime mesh generation.",
+        "Worked on ball interactions, obstacles, dynamic paths and reward/progression mechanics.",
+        "Collaborated with Voodoo during prototype development and iteration; the prototype received positive feedback."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "runtime mesh generation",
+        "physics",
+        "touch input"
+      ],
+      "slug": "ball-bash",
+      "studio": "Independent / freelance",
+      "platform": "Mobile",
+      "status": "Prototype",
+      "summary": "I co-developed touch drawing that turns player input into physical routes, barriers and redirects.",
+      "tags": [
+        "Gameplay",
+        "Procedural"
+      ],
+      "image": "media/ball-bash.webp",
+      "video": "media/ball-bash.mp4"
+    },
+    {
+      "title": "Ophelia",
+      "contributions": [
+        "Co-developed a first-person mystery puzzle game centered on exploration, environmental storytelling and clue-based progression.",
+        "Worked on puzzle-led progression through interconnected castle environments and an inventory for collecting and revisiting clues, including books and scrolls."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Puzzle design",
+        "Inventory systems",
+        "Level design"
+      ],
+      "slug": "ophelia",
+      "studio": "",
+      "platform": "",
+      "status": "",
+      "summary": "I co-developed a first-person mystery built around exploration, clues and inventory.",
+      "tags": [
+        "Gameplay"
+      ],
+      "image": "media/ophelia.webp",
+      "video": "media/ophelia.mp4"
+    },
+    {
+      "title": "Rock Paper Scissors IO",
+      "contributions": [
+        "Worked on gameplay systems, stability and runtime optimization."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "mobile optimization"
+      ],
+      "slug": "rock-paper-scissors-io",
+      "studio": "Crosshair Technology / RIFT Games",
+      "platform": "Mobile",
+      "status": "",
+      "summary": "I worked on gameplay, stability and runtime performance.",
+      "tags": [
+        "Gameplay"
+      ]
+    },
+    {
+      "title": "Lost Soul District",
+      "contributions": [
+        "Developed multiplayer gameplay for a PC shooter prototype.",
+        "Implemented competitive 1v1, 3v3 and 5v5 modes and their team-based gameplay mechanics."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Networked gameplay"
+      ],
+      "slug": "lost-soul-district",
+      "studio": "Geniteam Solutions",
+      "platform": "PC",
+      "status": "Prototype",
+      "summary": "I implemented networked team gameplay for 1v1, 3v3 and 5v5.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer"
+      ]
+    },
+    {
+      "title": "TWET",
+      "contributions": [
+        "Designed AI decision-making for a multiplayer turn-based strategy game.",
+        "Built AI that can play alongside people and handle different combinations of human and AI players within a team."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Turn-based gameplay",
+        "Gameplay AI"
+      ],
+      "slug": "twet",
+      "studio": "Geniteam Solutions",
+      "platform": "",
+      "status": "",
+      "summary": "I designed turn-based AI that can participate in mixed human and AI teams.",
+      "tags": [
+        "Gameplay",
+        "AI",
+        "Multiplayer"
+      ]
+    },
+    {
+      "title": "F1 Racing Prototype",
+      "contributions": [
+        "Built vehicle controllers for a competitive Formula racing prototype.",
+        "Implemented multiplayer networking and the networked race flow."
+      ],
+      "stack": [
+        "Unity",
+        "C#",
+        "Vehicle controls",
+        "Multiplayer networking"
+      ],
+      "slug": "f1-racing-prototype",
+      "studio": "Bleeding Edge Studio",
+      "platform": "",
+      "status": "Prototype",
+      "summary": "I built vehicle controls and networked race flow for a competitive Formula racing prototype.",
+      "tags": [
+        "Gameplay",
+        "Multiplayer"
+      ]
+    }
+  ],
+  "career": [
+    {
+      "studio": "Nexus Dev Studio",
+      "role": "Unity Game Developer",
+      "dates": "Jan 2025 – Aug 2026",
+      "description": "Built gameplay controllers, multiplayer synchronization and mixed-reality interactions for a released Meta Quest arcade.",
+      "projects": [
+        "nexus-arcade"
+      ]
+    },
+    {
+      "studio": "Bleeding Edge Studio",
+      "role": "Multiplayer Game Developer",
+      "dates": "Jan 2024 – Sep 2024",
+      "description": "Built multiplayer events and tutorials, tuned AI, worked on AWS-backed services and implemented controls and networked race flow for a Formula racing prototype.",
+      "projects": [
+        "thunder-horse-racing",
+        "f1-racing-prototype"
+      ]
+    },
+    {
+      "studio": "Crosshair Technology / RIFT Games",
+      "role": "Game Developer",
+      "dates": "Jan 2023 – Dec 2023",
+      "description": "Built card-game networking, UI and onboarding, developed physics-based controls and enemy AI, and improved mobile gameplay performance.",
+      "projects": [
+        "animalia",
+        "maze",
+        "rock-paper-scissors-io"
+      ]
+    },
+    {
+      "studio": "Geniteam Solutions",
+      "role": "Software Engineer",
+      "dates": "Jan 2022 – Dec 2022",
+      "description": "Built competitive multiplayer shooter modes and strategy-game AI. Integrated Firebase database, email and social authentication, and analytics for a multiplayer mobile card game.",
+      "projects": [
+        "lost-soul-district",
+        "twet"
+      ]
+    }
+  ],
+  "portrait": "media/usama-hassan.webp",
+  "email": "usamahassan944@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/usama-hassan-505b3a1a4/",
+  "github": "https://github.com/Usama-Hassan-944",
+  "bio": [
+    "I’m a Unity and C# game developer with 4+ years of professional experience across Meta Quest, PC, mobile and WebGL. My work spans shipped games and prototypes: from building three modes for a mixed-reality arcade to getting a multiplayer card game’s UI, networking and onboarding to work together.",
+    "I like solving problems players can feel. I’ve built bowling lanes that get assigned and synchronized as people join a shared room, supermarket customers that pick up where they left off after a restart, and drifting controls that hold up across five different modes. I’m open to remote roles and international relocation."
+  ]
+}
