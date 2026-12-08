@@ -13,3 +13,6 @@ Rollback: `rollback/editorial-2026-12-08` at `c6939923b4db9493ea92a40e619f14e912
 ## Application-ready release
 
 The original design is unchanged. The homepage reel and the Nexus, Animalia, and Maze feature clips use browser-ready files under `media/`. `_source/cinematic/publish-media.json` records only published files and their captions. **Do not add a narrated Nexus source or a link to private footage.** Every Nexus release clip and the reel are video-only H.264 MP4s. The other full-length players retain their existing gameplay sources. Rollback checkpoint: `rollback/cinematic-v1` (previous creative release); re-apply the silent Nexus policy before re-publishing a rollback.
+
+## Portfolio polish
+The searchable, server-rendered Expertise catalogue is generated from `_source/cinematic/expertise.json`. Only supported experience belongs in that public file. The original profile photograph is processed locally; the page makes no requests to LinkedIn for the image. Unity, Meta, Firebase and Git marks are local [Simple Icons 14.15.0](https://github.com/simple-icons/simple-icons/tree/14.15.0) assets; trademarks belong to their respective owners.

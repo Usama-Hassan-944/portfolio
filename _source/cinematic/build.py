@@ -9,6 +9,7 @@ def optional(name, fallback):
     return json.loads(path.read_text()) if path.exists() else fallback
 media=optional('publish-media.json',{})
 showcases=optional('engineering.json',[])
+expertise=json.loads((root/'expertise.json').read_text())
 data=json.loads((root/'content.json').read_text())
 projects=data['projects']; catalog={p['slug']:p for p in projects}
 base='/portfolio/'
@@ -44,12 +45,16 @@ def img(path, alt='',cls='', priority=False):
 def thumb(p):
     return img(p.get('image'), '') if p.get('image') else f'<span class="symbol" aria-hidden="true">{e("".join(x[0] for x in re.findall(r"[A-Za-z0-9]+",p["title"])[:4]))}</span>'
 def page(path,title,desc,body,nav,og=None):
-    navs=[('','Home'),('work/','Collection'),('engineering/','Engineering'),('about/','About'),('#contact','Contact')]
+    navs=[('','Home'),('work/','Collection'),('engineering/','Engineering'),('expertise/','Expertise'),('about/','About'),('#contact','Contact')]
     menu=''.join(f'<a href="{url(k)}"'+(' aria-current="page"' if nav==k else '')+f'>{l}</a>' for k,l in navs)
     canon=origin+url(path)
     ogimg= f'<meta property="og:image" content="{origin+url(og)}">' if og else ''
-    html=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141416"><title>{e(title)} | Usama Hassan</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta property="og:title" content="{e(title)} | Usama Hassan"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}">{ogimg}<link rel="icon" href="{url('mark.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{url('cinematic.css')}"><link rel="stylesheet" href="{url('motion-v2.css')}"><link rel="stylesheet" href="{url('application.css')}"><script src="{url('motion.js')}?v=2" defer></script><script src="{url('collection.js')}?v=2" defer></script><script src="{url('players.js')}" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wide nav"><a class="mark" href="{url()}" aria-label="Usama Hassan home">UH<span class="dot">.</span></a><nav aria-label="Main navigation">{menu}</nav>{button(resume,'Résumé ↗︎')}</div></header><main id="main">{body}</main><footer><div class="wide"><p>Usama Hassan <span class="dot">/</span> Unity Game Developer</p><div>{link('mailto:'+data['email'],'Email')}{local(resume,'Résumé ↗︎')}<button data-motion-toggle hidden aria-pressed="false">Pause motion</button></div></div></footer></body></html>'''
+    extra_scripts=f'<script src="{url('expertise.js')}" defer></script>' if path=='expertise/' else ''
+    html=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141416"><title>{e(title)} | Usama Hassan</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta property="og:title" content="{e(title)} | Usama Hassan"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}">{ogimg}<link rel="icon" href="{url('mark.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{url('cinematic.css')}"><link rel="stylesheet" href="{url('motion-v2.css')}?v=3"><link rel="stylesheet" href="{url('application.css')}"><link rel="stylesheet" href="{url('expertise.css')}"><script src="{url('motion.js')}?v=3" defer></script>{extra_scripts}<script src="{url('collection.js')}?v=2" defer></script><script src="{url('players.js')}" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wide nav"><a class="mark" href="{url()}" aria-label="Usama Hassan home">UH<span class="dot">.</span></a><nav aria-label="Main navigation">{menu}</nav>{button(resume,'Résumé ↗︎')}</div></header><main id="main">{body}</main><footer><div class="wide"><p>Usama Hassan <span class="dot">/</span> Unity Game Developer</p><div>{link('mailto:'+data['email'],'Email')}{local(resume,'Résumé ↗︎')}<button data-motion-toggle hidden aria-pressed="false">Pause motion</button></div></div></footer></body></html>'''
     dir=site/path;dir.mkdir(parents=True,exist_ok=True);(dir/'index.html').write_text(html)
+def slugify(value):
+    return re.sub('[^a-z0-9]+','-',value.lower()).strip('-')
+
 def chapter(scene, body, id=''):
     return f'<section class="chapter {scene}" data-scene="{scene}"'+(f' id="{id}"' if id else '')+f'><div class="wide scene-inner">{body}</div></section>'
 def video(sources,title,poster=None,ratio=None):
@@ -100,6 +105,18 @@ def spotlight(p):
     clips=media.get('features',{}).get(p['slug'],[])
     clip_link=local(detail+'#features',f'Explore {len(clips)} feature clip{"s" if len(clips)!=1 else ""} →','accent') if clips else ''
     return f'<div class="spot-media">{watch(p)}</div><div class="spot-copy"><a href="#catalogue-title" class="spot-return accent">↑ Back to project list</a><p class="eyebrow">{meta(p)}</p><h2>{e(p["title"])}</h2><p>{e(p["summary"])}</p><h3 class="spot-contrib-title">What I built</h3>{bullets(p,0,3)}{more}{stack(p)}<div class="actions">{button(detail,"Full project details ↗︎",True)}{action(p)}{clip_link}</div></div>'
+
+levels=('Core expertise','Production experience','Additional familiarity')
+icons={'Unity':'unity','Meta Quest & Meta XR SDK':'meta','Firebase Authentication':'firebase','Cloud Firestore':'firebase','Git & version control':'git'}
+def tech_logo(name):
+    logo=icons.get(name)
+    if not logo:return ''
+    return f'<span class="tech-logo"><img src="{url("media/tech/"+logo+".svg")}" width="17" height="17" alt="" loading="lazy"></span>'
+def tech_group_id(title):return 'stack-'+slugify(title)
+def tech_preview():
+    highlights=[('Unity','Core Development','Unity'),('C#','Core Development','C#'),('Photon Fusion','Multiplayer & Networking','Photon Fusion'),('Meta Quest & Meta XR SDK','XR & Spatial Computing','Meta Quest'),('Firebase Authentication','Firebase Ecosystem','Firebase'),('Addressables','Software Architecture','Addressables')]
+    return '<ul class="stack-preview">'+''.join(f'<li>{local("expertise/#"+tech_group_id(group),tech_logo(name)+e(label))}</li>' for name,group,label in highlights)+'</ul>'
+
 hero_p=projects[:4]
 portrait=data.get('portrait')
 bio='''<p>I’m a Unity and C# game developer with 4+ years of professional experience. My work spans shipped games and prototypes on Meta Quest, PC, mobile and WebGL, from multiplayer card games to mixed-reality bowling and simulation systems that preserve a player’s progress.</p><p>I like the work where game feel meets systems design: tuning a throw or a drift, then making sure it still behaves across players, scenes and sessions. This portfolio separates what I personally built from what the wider team shipped.</p>'''
@@ -120,7 +137,8 @@ def discipline_id(key):
     return 'system-'+re.sub('[^a-z0-9]+','-',key.lower()).strip('-')
 cap=''.join(local('engineering/#'+discipline_id(k),f'<span class="node" aria-hidden="true">{i:02d}</span><span>{v[0]}</span><span>↗︎</span>','cap-link') for i,(k,v) in enumerate(cats.items(),1))
 body+=chapter('engineering',f'''<div class="chapter-head">{heading("04 / What I build","Engineering capabilities")}</div><div class="cap-strip">{cap}</div>''')
-body+=chapter('finale',f'''{heading("05 / Contact","Let’s build something great")}<p>Open to remote roles and international relocation.</p>{contact()}''','contact')
+body+=chapter('expertise',f'''<div class="chapter-head split"><div>{heading("05 / Production stack","Technical expertise")}</div>{button("expertise/","Explore the full stack →")}</div>{tech_preview()}''')
+body+=chapter('finale',f'''{heading("06 / Contact","Let’s build something great")}<p>Open to remote roles and international relocation.</p>{contact()}''','contact')
 page('','Unity Game Developer','Gameplay, multiplayer and mixed-reality engineering across '+str(len(projects))+' projects.',body,'',hero.get('image'))
 filters='<button type="button" data-filter="" aria-pressed="true">All <span>'+str(len(projects))+'</span></button>'+''.join(f'<button type="button" data-filter="{e(k)}" aria-pressed="false">{e(k)} <span>{sum(k in p["tags"] for p in projects)}</span></button>' for k in cats if any(k in p['tags'] for p in projects))
 tpl=''.join(f'<template id="spot-{e(p["slug"])}">{spotlight(p)}</template>' for p in projects[1:])
@@ -151,9 +169,48 @@ for i,item in enumerate(showcases,1):
     caps.append(f'<section class="system" id="{discipline_id(discipline_key(item))}"><div><p class="eyebrow">Discipline {i:02d}</p><h2>{e(item["title"])}</h2><p>{e(item["description"])}</p>{fl}</div><ul>{"".join(ex)}</ul></section>')
 page('engineering/','Engineering','Evidence of the gameplay, multiplayer, AI, XR and production systems Usama Hassan built.',f'<div class="wide subpage"><div class="page-head"><p class="eyebrow">Engineering / Feature Showcase</p><h1>Systems behind the games<span class="dot">.</span></h1><p class="lede">What I built, with concrete examples from the projects.</p></div>{"".join(caps)}</div>','engineering/')
 
+engineering_keys={
+    'Gameplay & Physics':'Gameplay',
+    'Multiplayer & Networking':'Multiplayer',
+    'AI & Simulation':'AI',
+    'XR & Spatial Computing':'Mixed reality',
+    'Software Architecture':'Procedural',
+    'Backend & Cloud Infrastructure':'Live services',
+    'Live Operations':'Live services',
+    'UI & UX Implementation':'UI, UX implementation & onboarding',
+    'Lighting & Presentation':'Lighting & environment setup',
+    'Optimization & Development Workflow':'Optimization & stability',
+}
+groups=[]; jumps=[]; total_skills=0
+for group in expertise:
+    group_title=group['title']
+    key=tech_group_id(group_title)
+    items=[]
+    for item in group['items']:
+        total_skills+=1
+        evidence_links=' / '.join(local(x['href'],e(x['label']),'accent') for x in item['links'])
+        rel=f'<p class="tech-proof">{evidence_links}</p>' if evidence_links else ''
+        items.append(f'<li class="tech-card" data-tech="{e(item["level"])}"><div class="tech-card-head">{tech_logo(item["name"])}<h3>{e(item["name"])}</h3></div><p class="tech-level">{e(item["level"])}</p><p>{e(item["evidence"])}</p>{rel}</li>')
+    proof=local('engineering/#'+discipline_id(engineering_keys[group_title]),'See engineering examples →','accent') if group_title in engineering_keys else ''
+    jumps.append(f'<li><a href="#{key}">{e(group_title)}</a></li>')
+    groups.append(f'<section class="tech-group" id="{key}" aria-labelledby="{key}-title"><div class="tech-group-head"><h2 id="{key}-title">{e(group_title)}</h2>{proof}</div><ul class="tech-grid">{"".join(items)}</ul></section>')
+options=''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in levels)
+body=f'''<div class="wide subpage expertise-page">
+<div class="page-head"><p class="eyebrow">Expertise / Production stack</p><h1>Technical expertise<span class="dot">.</span></h1>
+<p class="lede">The tools and methods behind my Unity work, from gameplay and multiplayer to mixed reality and production.</p>
+<p>{local('engineering/','See what I built in Engineering →','accent')}</p>
+</div>
+<div class="tech-legend"><p><strong>Core expertise</strong> · Skills I rely on across my work.</p><p><strong>Production experience</strong> · Tools and methods used on projects.</p><p><strong>Additional familiarity</strong> · Prototype, coursework or limited hands-on use.</p></div>
+<form class="tech-controls" aria-label="Filter technical expertise" hidden><label for="tech-search">Search technologies<input type="search" id="tech-search" placeholder="Try Photon, Firebase or WebGL" autocomplete="off"></label><label for="tech-level">Experience<select id="tech-level"><option value="">All experience</option>{options}</select></label><button class="button" type="reset">Clear filters</button><p class="tech-count" role="status">{total_skills} entries</p></form>
+<nav class="tech-navigation" aria-labelledby="tech-jump-title"><details><summary id="tech-jump-title">Jump to a category</summary><ul>{"".join(jumps)}</ul></details></nav>
+<p class="tech-empty" hidden>No matches. Try another term or clear the filters.</p>
+{"".join(groups)}
+</div>'''
+page('expertise/','Technical expertise','Browse Usama Hassan’s Unity, C#, gameplay, multiplayer, XR and production technology experience, with project examples.',body,'expertise/')
+
 timeline=''.join(f'<article class="career-row"><div><p class="eyebrow">{e(c.get("dates"))}</p><h3>{e(c["studio"])}</h3><p>{e(c["role"])}</p></div><div><p>{e(c["description"])}</p><div class="actions">{"".join(local(route(catalog[s]),e(catalog[s]["title"]),"accent") for s in c["projects"] if s in catalog)}</div></div></article>' for c in data['career'])
 body=f'<div class="wide subpage"><div class="page-head"><p class="eyebrow">About & career</p><h1>Usama Hassan<span class="dot">.</span></h1><p class="lede">Unity Game Developer</p></div><div class="about-intro">{img(portrait,"Portrait of Usama Hassan") if portrait else ""}<div>{bio}{contact()}</div></div><div class="timeline"><h2>Professional experience</h2>{timeline}</div></div>'+chapter('finale',heading('Contact','Let’s talk')+contact(),'contact')
 page('about/','About & career','Meet Usama Hassan, Unity Game Developer, and see his professional experience.',body,'about/')
 (site/'.nojekyll').touch()
-paths=['','work/','engineering/','about/']+[route(p) for p in projects]
+paths=['','work/','engineering/','expertise/','about/']+[route(p) for p in projects]
 (site/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{origin+url(path)}</loc></url>' for path in paths)+'</urlset>')

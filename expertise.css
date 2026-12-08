@@ -1,0 +1,36 @@
+/* Technical catalogue. The core portfolio palette and layout are unchanged. */
+.stack-preview,.tech-grid,.tech-navigation ul{list-style:none;margin:0;padding:0}
+.chapter.expertise{background:linear-gradient(147deg,#221b1b,#17171a 68%);border-block-start:1px solid var(--edge)}
+.stack-preview{display:flex;flex-wrap:wrap;gap:10px}
+.stack-preview a{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:7px 14px;border:1px solid var(--edge);border-radius:6px;background:var(--panel);color:var(--ivory);font-weight:700;text-decoration:none}
+.stack-preview a:hover,.stack-preview a:focus-visible{border-color:var(--amber);color:var(--amber)}
+.tech-logo{display:inline-grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:5px;background:#f0dfc8}
+.tech-logo img{width:17px;height:17px;object-fit:contain}
+.tech-legend{display:flex;flex-wrap:wrap;gap:8px 22px;padding:16px 0;border-block:1px solid var(--edge);color:var(--muted);font-size:.88rem}
+.tech-legend p{margin:0}.tech-legend strong{color:var(--ivory)}
+.tech-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:10px 15px;align-items:end;margin:26px 0 0}
+.tech-controls label{display:grid;gap:4px;font-weight:700;font-size:.9rem}
+.tech-controls input,.tech-controls select{box-sizing:border-box;min-width:0;width:100%;padding:9px 11px;min-height:44px;font:inherit;color:var(--ivory);background:var(--panel);border:1px solid #776357;border-radius:5px}
+.tech-controls input::placeholder{color:var(--muted);opacity:1}
+.tech-count{grid-column:1/-1;min-height:1.5em;margin:0;color:var(--muted)}
+.tech-controls button{min-height:44px}
+.tech-navigation{margin-block:14px 32px}
+.tech-navigation summary{width:fit-content;cursor:pointer;padding:8px 0;color:var(--amber);font-weight:700}
+.tech-navigation ul{display:flex;flex-wrap:wrap;gap:5px 16px}
+.tech-navigation a{display:inline-block;padding:5px 0;color:var(--ivory);text-underline-offset:3px}
+.tech-group{padding:24px 0 31px;border-top:1px solid var(--edge)}
+.tech-group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:13px}
+.tech-group-head h2,.tech-card h3{margin:0}
+.tech-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tech-card{background:var(--panel);border:1px solid var(--edge);border-radius:7px;padding:16px;overflow-wrap:anywhere}
+.tech-card-head{display:flex;gap:8px;align-items:start}
+.tech-card h3{font-size:1rem;line-height:1.35}
+.tech-card p{font-size:.88rem;margin:.55em 0 0;color:var(--muted)}
+.tech-card .tech-level{color:var(--amber);font-size:.72rem;letter-spacing:.035em;font-weight:800;text-transform:uppercase}
+.tech-proof a{text-underline-offset:3px}
+.tech-empty{min-height:7rem;margin:24px 0 0}
+.portrait-frame:has(img[src$="usama-hassan-profile.webp"]) img,.about-intro img[src$="usama-hassan-profile.webp"]{object-fit:contain;object-position:center;background:#211a19}
+@media(max-width:850px){.tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){.tech-controls{grid-template-columns:minmax(0,1fr) auto}.tech-controls label:first-child{grid-column:1/-1}.tech-grid{grid-template-columns:minmax(0,1fr)}.tech-group-head{align-items:start;flex-direction:column;gap:4px}.tech-card{padding:13px}}
+@media(max-width:340px){.nav nav a{font-size:.65rem}.nav nav{gap:3px}}
+.tech-controls[hidden],.tech-group[hidden],.tech-card[hidden],.tech-navigation[hidden],.tech-navigation li[hidden]{display:none}
