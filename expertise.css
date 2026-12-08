@@ -34,3 +34,26 @@
 @media(max-width:570px){.tech-controls{grid-template-columns:minmax(0,1fr) auto}.tech-controls label:first-child{grid-column:1/-1}.tech-grid{grid-template-columns:minmax(0,1fr)}.tech-group-head{align-items:start;flex-direction:column;gap:4px}.tech-card{padding:13px}}
 @media(max-width:340px){.nav nav a{font-size:.65rem}.nav nav{gap:3px}}
 .tech-controls[hidden],.tech-group[hidden],.tech-card[hidden],.tech-navigation[hidden],.tech-navigation li[hidden]{display:none}
+
+/* A family shows its members first. Case-study notes are available on demand. */
+.tech-focus,.tech-tags,.tech-evidence ul{list-style:none;margin:0;padding:0}
+.tech-focus,.tech-tags{display:flex;flex-wrap:wrap;gap:7px}
+.tech-focus a{display:inline-block;padding:5px 10px;border:1px solid var(--amber);border-radius:4px;color:var(--amber);text-underline-offset:3px}
+.tech-legend p{display:inline-flex;align-items:center;gap:7px}
+.tech-group .tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tech-family{min-width:0}
+.tech-family h3{font-size:1.12rem}
+.tech-tags{margin-top:12px}
+.tech-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border:1px solid #66554c;border-radius:5px;color:var(--ivory);font-size:.8rem;line-height:1.4}
+.tech-tag[data-strength="core"]{border-color:#b69169;color:var(--amber);font-weight:700}
+.tech-tag[data-strength="familiarity"]{color:var(--muted);border-style:dashed}
+.tech-mark{display:inline-block;width:.45rem;height:.45rem;flex:0 0 .45rem;border:1px solid currentColor;border-radius:50%}
+[data-strength="core"] .tech-mark{color:var(--amber);background:currentColor}
+[data-strength="production"] .tech-mark{color:var(--ivory);border-radius:1px;background:currentColor}
+[data-strength="familiarity"] .tech-mark{color:var(--muted)}
+.tech-evidence{margin-top:12px;padding-top:8px;border-top:1px solid var(--edge);font-size:.85rem}
+.tech-evidence summary{width:fit-content;padding-block:3px;cursor:pointer;color:var(--amber);font-weight:700}
+.tech-evidence li{margin-top:10px}
+.tech-evidence li p{margin-top:2px}
+.tech-tag[hidden],.tech-evidence[hidden],.tech-evidence li[hidden]{display:none}
+@media(max-width:650px){.tech-group .tech-grid{grid-template-columns:minmax(0,1fr)}}

@@ -9,7 +9,7 @@ def optional(name, fallback):
     return json.loads(path.read_text()) if path.exists() else fallback
 media=optional('publish-media.json',{})
 showcases=optional('engineering.json',[])
-expertise=json.loads((root/'expertise.json').read_text())
+expertise=json.loads((root/'expertise-groups.json').read_text())
 data=json.loads((root/'content.json').read_text())
 projects=data['projects']; catalog={p['slug']:p for p in projects}
 base='/portfolio/'
@@ -49,8 +49,9 @@ def page(path,title,desc,body,nav,og=None):
     menu=''.join(f'<a href="{url(k)}"'+(' aria-current="page"' if nav==k else '')+f'>{l}</a>' for k,l in navs)
     canon=origin+url(path)
     ogimg= f'<meta property="og:image" content="{origin+url(og)}">' if og else ''
-    extra_scripts=f'<script src="{url('expertise.js')}" defer></script>' if path=='expertise/' else ''
-    html=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141416"><title>{e(title)} | Usama Hassan</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta property="og:title" content="{e(title)} | Usama Hassan"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}">{ogimg}<link rel="icon" href="{url('mark.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{url('cinematic.css')}"><link rel="stylesheet" href="{url('motion-v2.css')}?v=3"><link rel="stylesheet" href="{url('application.css')}"><link rel="stylesheet" href="{url('expertise.css')}"><script src="{url('motion.js')}?v=3" defer></script>{extra_scripts}<script src="{url('collection.js')}?v=2" defer></script><script src="{url('players.js')}" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wide nav"><a class="mark" href="{url()}" aria-label="Usama Hassan home">UH<span class="dot">.</span></a><nav aria-label="Main navigation">{menu}</nav>{button(resume,'Résumé ↗︎')}</div></header><main id="main">{body}</main><footer><div class="wide"><p>Usama Hassan <span class="dot">/</span> Unity Game Developer</p><div>{link('mailto:'+data['email'],'Email')}{local(resume,'Résumé ↗︎')}<button data-motion-toggle hidden aria-pressed="false">Pause motion</button></div></div></footer></body></html>'''
+    style_rev='?v=families' if path=='expertise/' else ''
+    extra_scripts=f'<script src="{url('expertise.js')}?v=families" defer></script>' if path=='expertise/' else ''
+    html=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141416"><title>{e(title)} | Usama Hassan</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta property="og:title" content="{e(title)} | Usama Hassan"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}">{ogimg}<link rel="icon" href="{url('mark.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{url('cinematic.css')}"><link rel="stylesheet" href="{url('motion-v2.css')}?v=3"><link rel="stylesheet" href="{url('application.css')}"><link rel="stylesheet" href="{url('expertise.css')}{style_rev}"><script src="{url('motion.js')}?v=3" defer></script>{extra_scripts}<script src="{url('collection.js')}?v=2" defer></script><script src="{url('players.js')}" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wide nav"><a class="mark" href="{url()}" aria-label="Usama Hassan home">UH<span class="dot">.</span></a><nav aria-label="Main navigation">{menu}</nav>{button(resume,'Résumé ↗︎')}</div></header><main id="main">{body}</main><footer><div class="wide"><p>Usama Hassan <span class="dot">/</span> Unity Game Developer</p><div>{link('mailto:'+data['email'],'Email')}{local(resume,'Résumé ↗︎')}<button data-motion-toggle hidden aria-pressed="false">Pause motion</button></div></div></footer></body></html>'''
     dir=site/path;dir.mkdir(parents=True,exist_ok=True);(dir/'index.html').write_text(html)
 def slugify(value):
     return re.sub('[^a-z0-9]+','-',value.lower()).strip('-')
@@ -181,27 +182,44 @@ engineering_keys={
     'Lighting & Presentation':'Lighting & environment setup',
     'Optimization & Development Workflow':'Optimization & stability',
 }
-groups=[]; jumps=[]; total_skills=0
-for group in expertise:
-    group_title=group['title']
+groups=[]; jumps=[]; total_skills=0; total_families=0
+level_keys={'Core expertise':'core','Production experience':'production','Additional familiarity':'familiarity'}
+family_icons={'firebase':'Firebase Authentication','source control':'Git & version control','version control':'Git & version control','spatial development':'Meta Quest & Meta XR SDK','engine and programming':'Unity'}
+for category in expertise:
+    group_title=category['title']
     key=tech_group_id(group_title)
-    items=[]
-    for item in group['items']:
-        total_skills+=1
-        evidence_links=' / '.join(local(x['href'],e(x['label']),'accent') for x in item['links'])
-        rel=f'<p class="tech-proof">{evidence_links}</p>' if evidence_links else ''
-        items.append(f'<li class="tech-card" data-tech="{e(item["level"])}"><div class="tech-card-head">{tech_logo(item["name"])}<h3>{e(item["name"])}</h3></div><p class="tech-level">{e(item["level"])}</p><p>{e(item["evidence"])}</p>{rel}</li>')
+    families=[]
+    for family in category['groups']:
+        total_families+=1
+        items=[]; examples=[]
+        for i,item in enumerate(family['items']):
+            total_skills+=1
+            name=item['name']
+            level=item['level']
+            aliases=' | '.join(item.get('aliases',[]))
+            items.append(f'<li class="tech-tag" data-tech="{e(level)}" data-tech-ref="{i}" data-aliases="{e(aliases)}" data-strength="{level_keys[level]}"><span class="tech-mark" aria-hidden="true"></span>{e(name)}<span class="sr"> ({e(level)})</span></li>')
+            if item['links']:
+                evidence_links=' / '.join(local(x['href'],e(x['label']),'accent') for x in item['links'])
+                examples.append(f'<li data-evidence-ref="{i}"><strong>{e(name)}</strong><p>{e(item["evidence"])}</p><p class="tech-proof">{evidence_links}</p></li>')
+        title=family['title']
+        lookup=title.lower()
+        logo_key=next((value for prefix,value in family_icons.items() if prefix in lookup),'')
+        if not logo_key:
+            logo_key=next((item['name'] for item in family['items'] if item['name'] in icons),'')
+        logo=tech_logo(logo_key)
+        detail=f'<details class="tech-evidence"><summary>Project evidence</summary><ul>{"".join(examples)}</ul></details>' if examples else ''
+        families.append(f'<li class="tech-card tech-family"><div class="tech-card-head">{logo}<h3>{e(title)}</h3></div><p>{e(family["description"])}</p><ul class="tech-tags" aria-label="Technologies and skills">{"".join(items)}</ul>{detail}</li>')
     proof=local('engineering/#'+discipline_id(engineering_keys[group_title]),'See engineering examples →','accent') if group_title in engineering_keys else ''
     jumps.append(f'<li><a href="#{key}">{e(group_title)}</a></li>')
-    groups.append(f'<section class="tech-group" id="{key}" aria-labelledby="{key}-title"><div class="tech-group-head"><h2 id="{key}-title">{e(group_title)}</h2>{proof}</div><ul class="tech-grid">{"".join(items)}</ul></section>')
+    groups.append(f'<section class="tech-group" id="{key}" aria-labelledby="{key}-title"><div class="tech-group-head"><h2 id="{key}-title">{e(group_title)}</h2>{proof}</div><ul class="tech-grid">{"".join(families)}</ul></section>')
 options=''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in levels)
 body=f'''<div class="wide subpage expertise-page">
 <div class="page-head"><p class="eyebrow">Expertise / Production stack</p><h1>Technical expertise<span class="dot">.</span></h1>
 <p class="lede">The tools and methods behind my Unity work, from gameplay and multiplayer to mixed reality and production.</p>
-<p>{local('engineering/','See what I built in Engineering →','accent')}</p>
+<p>{local('engineering/','See what I built in Engineering →','accent')}</p><ul class="tech-focus" aria-label="Core areas"><li><a href="#stack-core-development">Unity &amp; C#</a></li><li><a href="#stack-gameplay-physics">Gameplay</a></li><li><a href="#stack-multiplayer-networking">Multiplayer</a></li><li><a href="#stack-xr-spatial-computing">XR</a></li></ul>
 </div>
-<div class="tech-legend"><p><strong>Core expertise</strong> · Skills I rely on across my work.</p><p><strong>Production experience</strong> · Tools and methods used on projects.</p><p><strong>Additional familiarity</strong> · Prototype, coursework or limited hands-on use.</p></div>
-<form class="tech-controls" aria-label="Filter technical expertise" hidden><label for="tech-search">Search technologies<input type="search" id="tech-search" placeholder="Try Photon, Firebase or WebGL" autocomplete="off"></label><label for="tech-level"><span id="tech-level-label">Experience</span><select id="tech-level" aria-labelledby="tech-level-label"><option value="">All experience</option>{options}</select></label><button class="button" type="reset">Clear filters</button><p class="tech-count" role="status">{total_skills} entries</p></form>
+<div class="tech-legend"><p data-strength="core"><span class="tech-mark" aria-hidden="true"></span><strong>Core expertise</strong></p><p data-strength="production"><span class="tech-mark" aria-hidden="true"></span><strong>Production experience</strong></p><p data-strength="familiarity"><span class="tech-mark" aria-hidden="true"></span><strong>Additional familiarity</strong></p></div>
+<form class="tech-controls" aria-label="Filter technical expertise" hidden><label for="tech-search">Search technologies<input type="search" id="tech-search" placeholder="Try Photon Fusion, Crashlytics or Git LFS" autocomplete="off"></label><label for="tech-level"><span id="tech-level-label">Experience</span><select id="tech-level" aria-labelledby="tech-level-label"><option value="">All experience</option>{options}</select></label><button class="button" type="reset">Clear filters</button><p class="tech-count" role="status">{total_skills} skills across {total_families} technology families</p></form>
 <nav class="tech-navigation" aria-labelledby="tech-jump-title"><details><summary id="tech-jump-title">Jump to a category</summary><ul>{"".join(jumps)}</ul></details></nav>
 <p class="tech-empty" hidden>No matches. Try another term or clear the filters.</p>
 {"".join(groups)}

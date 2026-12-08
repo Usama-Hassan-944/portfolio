@@ -1,0 +1,2647 @@
+[
+  {
+    "title": "Core Development",
+    "groups": [
+      {
+        "title": "Unity & C#",
+        "description": "Primary game-development environment for Unity projects, from 2D browser games to 3D and mixed reality.",
+        "items": [
+          {
+            "name": "Unity",
+            "level": "Core expertise",
+            "evidence": "Built games and prototypes across PC, iOS, Android, WebGL and Meta Quest.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "C#",
+            "level": "Core expertise",
+            "evidence": "Implemented gameplay controllers, simulation systems, UI and multiplayer features in Unity.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ]
+          },
+          {
+            "name": "2D & 3D development",
+            "level": "Core expertise",
+            "evidence": "Built a 2D WebGL board game and worked on 3D driving, maze and mixed-reality gameplay.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Architecture & programming",
+        "description": "Patterns and data-driven design for gameplay that can grow without rewriting its core.",
+        "items": [
+          {
+            "name": "Object-oriented programming (OOP)",
+            "level": "Core expertise",
+            "evidence": "Organized Unity gameplay into C# controllers, state machines and command-based tasks.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          },
+          {
+            "name": "Game architecture",
+            "level": "Core expertise",
+            "evidence": "Built a shared simulation core and integrated network state with an existing card-game framework.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "Design patterns",
+            "level": "Core expertise",
+            "evidence": "Used commands and queues for simulation tasks and dependency injection in card-game systems.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "Data-driven development",
+            "level": "Core expertise",
+            "evidence": "Used JSON for supermarket workflows and C# data for level progression.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Additional languages",
+        "description": "Supporting programming languages alongside Unity and C#.",
+        "items": [
+          {
+            "name": "C++",
+            "level": "Additional familiarity",
+            "evidence": "Supporting languages outside my primary Unity and C# work.",
+            "links": []
+          },
+          {
+            "name": "Python",
+            "level": "Additional familiarity",
+            "evidence": "Supporting languages outside my primary Unity and C# work.",
+            "links": []
+          },
+          {
+            "name": "JavaScript",
+            "level": "Additional familiarity",
+            "evidence": "Supporting languages outside my primary Unity and C# work.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Gameplay & Physics",
+    "groups": [
+      {
+        "title": "Gameplay controls & physics",
+        "description": "Player movement, vehicle handling, collisions and combat.",
+        "items": [
+          {
+            "name": "Custom gameplay controllers",
+            "level": "Core expertise",
+            "evidence": "Built arcade-mode controllers and a physics-based bowling throw from scratch.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-gameplay"
+              }
+            ]
+          },
+          {
+            "name": "Vehicle controllers",
+            "level": "Core expertise",
+            "evidence": "Built a custom drift controller and adapted RCC for rescue and industrial vehicles.",
+            "links": [
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              },
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "F1 Racing Prototype",
+                "href": "work/f1-racing-prototype/"
+              }
+            ]
+          },
+          {
+            "name": "Character controllers",
+            "level": "Production experience",
+            "evidence": "Developed a physics-driven maze player controller using PuppetMaster.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          },
+          {
+            "name": "Physics-based gameplay",
+            "level": "Core expertise",
+            "evidence": "Implemented bowling throws, drifting, and physical interactions with player-drawn meshes.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              },
+              {
+                "label": "Ball Bash",
+                "href": "work/ball-bash/"
+              }
+            ]
+          },
+          {
+            "name": "Combat systems",
+            "level": "Production experience",
+            "evidence": "Developed shooting interactions and boxing combat and training systems.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Collision systems",
+            "level": "Production experience",
+            "evidence": "Adjusted layer-based collision behavior in a Unity Android prototype and built obstacle interactions for Ball Bash.",
+            "links": [
+              {
+                "label": "Ball Bash",
+                "href": "work/ball-bash/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Controller packages",
+        "description": "Production controller packages adapted to the game’s physics and behavior.",
+        "items": [
+          {
+            "name": "PuppetMaster",
+            "level": "Production experience",
+            "evidence": "Customized PuppetMaster for a physics-driven player controller.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          },
+          {
+            "name": "RCC (Realistic Car Controller)",
+            "level": "Production experience",
+            "evidence": "Customized RCC controllers for cranes, fire trucks, ambulances and other specialized vehicles.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Procedural gameplay",
+        "description": "Generate roads, object placement and collision geometry as play unfolds.",
+        "items": [
+          {
+            "name": "Procedural generation",
+            "level": "Core expertise",
+            "evidence": "Generated roads and used weighted spawning for obstacles and pickups.",
+            "links": [
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-procedural"
+              }
+            ]
+          },
+          {
+            "name": "Runtime mesh generation",
+            "level": "Production experience",
+            "evidence": "Co-developed touch drawing that turns player marks into physical paths and barriers.",
+            "links": [
+              {
+                "label": "Ball Bash",
+                "href": "work/ball-bash/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Multiplayer & Networking",
+    "groups": [
+      {
+        "title": "Photon networking",
+        "description": "Real-time and turn-based multiplayer built around Photon’s networking and voice stack.",
+        "items": [
+          {
+            "name": "Photon Fusion",
+            "level": "Core expertise",
+            "evidence": "Developed Animalia multiplayer architecture and synchronized Nexus Arcade gameplay and avatars.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-multiplayer"
+              }
+            ]
+          },
+          {
+            "name": "Photon PUN 2",
+            "level": "Production experience",
+            "evidence": "Developed turn-based WebGL gameplay and co-developed synchronized mobile poker sessions.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              }
+            ]
+          },
+          {
+            "name": "Fusion Voice",
+            "level": "Production experience",
+            "evidence": "Implemented multiplayer voice alongside Meta Avatar and gameplay synchronization.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Netcode for GameObjects",
+            "level": "Additional familiarity",
+            "evidence": "Supporting Unity networking framework alongside Photon.",
+            "links": [],
+            "aliases": [
+              "NGO",
+              "Unity Netcode"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "State & object ownership",
+        "description": "Keep player interaction, avatars, game state and shared objects consistent across clients.",
+        "items": [
+          {
+            "name": "Network state synchronization",
+            "level": "Core expertise",
+            "evidence": "Synchronized bowling lanes, card-game state and poker tables across clients.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              }
+            ]
+          },
+          {
+            "name": "Networked object ownership",
+            "level": "Production experience",
+            "evidence": "Implemented ownership for multiplayer shooting weapons.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Co-located multiplayer",
+            "level": "Production experience",
+            "evidence": "Supported co-located and online participation within Nexus Arcade.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Real-time & turn-based multiplayer",
+            "level": "Core expertise",
+            "evidence": "Built real-time arcade interactions and turn-based multiplayer card and board gameplay.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sessions, servers & chat",
+        "description": "Room flows, multiplayer sessions, hosted play and player communication.",
+        "items": [
+          {
+            "name": "Rooms & session management",
+            "level": "Core expertise",
+            "evidence": "Implemented private rooms, invite codes, session management and multiplayer join flows.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Dedicated servers",
+            "level": "Production experience",
+            "evidence": "Worked with Unity Multiplay dedicated servers for a multiplayer PC card game.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "Text & voice chat",
+            "level": "Production experience",
+            "evidence": "Implemented WebGL chat and worked with text and voice chat for multiplayer games.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "XR & Spatial Computing",
+    "groups": [
+      {
+        "title": "Meta Quest development",
+        "description": "Quest-native software and spatial building blocks for mixed-reality games.",
+        "items": [
+          {
+            "name": "Meta Quest",
+            "level": "Core expertise",
+            "evidence": "Built Shooting Arena, Ten Pin Bowling and Boxing features for a Meta Quest release.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-mixed-reality"
+              }
+            ]
+          },
+          {
+            "name": "Meta XR SDK",
+            "level": "Core expertise",
+            "evidence": "Built Shooting Arena, Ten Pin Bowling and Boxing features for a Meta Quest release.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-mixed-reality"
+              }
+            ]
+          },
+          {
+            "name": "MR Utility Kit (MRUK)",
+            "level": "Production experience",
+            "evidence": "Worked with Meta’s mixed-reality room tooling for Nexus Arcade.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Spatial anchors",
+            "level": "Production experience",
+            "evidence": "Worked with spatial anchors in a shared mixed-reality experience.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Meta Avatars",
+            "level": "Production experience",
+            "evidence": "Synchronized avatar representations over Photon Fusion.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Spatial interaction & multiplayer",
+        "description": "Use physical-room data, tracked hands and virtual transitions within each player’s own space.",
+        "items": [
+          {
+            "name": "Hand tracking & spatial interaction",
+            "level": "Production experience",
+            "evidence": "Implemented distance hand grab, close hand grab, pinch grab and palm grab.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Room-aware gameplay",
+            "level": "Production experience",
+            "evidence": "Used room data and NavMesh for virtual animals roaming in physical rooms.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "MR/VR transitions",
+            "level": "Production experience",
+            "evidence": "Built walk-through portals that switch a player into a virtual booth and back to mixed reality.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Client-relative spatial multiplayer",
+            "level": "Production experience",
+            "evidence": "Each client uses its own player’s physical placement and represents other players through Fusion.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Additional XR frameworks",
+        "description": "Unity tools for AR and standards-based XR integration.",
+        "items": [
+          {
+            "name": "AR Foundation",
+            "level": "Additional familiarity",
+            "evidence": "Unity framework for AR application development.",
+            "links": []
+          },
+          {
+            "name": "OpenXR",
+            "level": "Additional familiarity",
+            "evidence": "Standards-based XR runtime integration.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "AI & Simulation",
+    "groups": [
+      {
+        "title": "Navigation & decision-making",
+        "description": "Agents that navigate, detect players and choose actions in real time or by turn.",
+        "items": [
+          {
+            "name": "NavMesh",
+            "level": "Core expertise",
+            "evidence": "Used navigation for maze enemies and room-aware animals.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-ai"
+              }
+            ]
+          },
+          {
+            "name": "State machines",
+            "level": "Core expertise",
+            "evidence": "Built distinct enemy behaviors around state and detection rules.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          },
+          {
+            "name": "Enemy AI",
+            "level": "Production experience",
+            "evidence": "Implemented proximity chasing and radar/line-of-sight detection.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          },
+          {
+            "name": "Racing AI",
+            "level": "Production experience",
+            "evidence": "Built simulated rivals and optimized opponent behavior.",
+            "links": [
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Decision-making",
+            "level": "Production experience",
+            "evidence": "Designed strategy AI for teams containing both human and AI players.",
+            "links": [
+              {
+                "label": "TWET",
+                "href": "work/twet/"
+              }
+            ]
+          },
+          {
+            "name": "Proximity & line-of-sight detection",
+            "level": "Production experience",
+            "evidence": "Implemented proximity chasers and line-of-sight sentries.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Simulation & persistent behavior",
+        "description": "Customer workflows with command-based tasks, queues and resumable state.",
+        "items": [
+          {
+            "name": "Customer AI",
+            "level": "Production experience",
+            "evidence": "Built customer item collection, baskets, shelf interactions and checkout behavior.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Command-based tasks & task queues",
+            "level": "Core expertise",
+            "evidence": "Designed command-based customer tasks and queue-based checkout and order flows.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Persistent AI state",
+            "level": "Production experience",
+            "evidence": "Restored checkout positions and customer basket contents after restart.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Software Architecture",
+    "groups": [
+      {
+        "title": "Code organization & state",
+        "description": "Reusable modules, dependencies and persistent game state.",
+        "items": [
+          {
+            "name": "Zenject & dependency injection",
+            "level": "Production experience",
+            "evidence": "Worked with Zenject while integrating card-game systems, UI and network state.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "UniRx & reactive programming",
+            "level": "Production experience",
+            "evidence": "Worked with UniRx around the UI and multiplayer integration of a customized card-game framework.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "JSON",
+            "level": "Core expertise",
+            "evidence": "Organized supermarket behavior and task rules through data-driven JSON workflows.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Modular architecture",
+            "level": "Core expertise",
+            "evidence": "Shared one gameplay core across distinct additive environments.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Command patterns",
+            "level": "Production experience",
+            "evidence": "Used commands to extend customer AI without rewriting the underlying simulation loop.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Persistent game state",
+            "level": "Core expertise",
+            "evidence": "Persisted simulation progress and worked on multiplayer game and session state.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "ScriptableObjects",
+            "level": "Additional familiarity",
+            "evidence": "Reusable Unity data assets.",
+            "links": []
+          },
+          {
+            "name": "Object pooling",
+            "level": "Additional familiarity",
+            "evidence": "Reuse of recurring objects to reduce runtime allocation.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Content packaging & scenes",
+        "description": "Asset and scene boundaries that support reuse across environments.",
+        "items": [
+          {
+            "name": "Addressables",
+            "level": "Production experience",
+            "evidence": "Worked with Unity Addressables on a multiplayer card game.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "Additive scene management",
+            "level": "Production experience",
+            "evidence": "Used one gameplay core across 10 additive Unity environments.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "AssetBundles",
+            "level": "Additional familiarity",
+            "evidence": "Packaged Unity asset delivery.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Backend & Cloud Infrastructure",
+    "groups": [
+      {
+        "title": "Cloud hosting & multiplayer deployment",
+        "description": "Hosted multiplayer services, server deployment, configuration and matchmaking.",
+        "items": [
+          {
+            "name": "AWS",
+            "level": "Production experience",
+            "evidence": "Integrated with AWS-backed services and worked on multiplayer hosting for a live game.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Unity Multiplay",
+            "level": "Production experience",
+            "evidence": "Worked with Unity Multiplay dedicated server orchestration.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "Multiplayer server hosting",
+            "level": "Production experience",
+            "evidence": "Worked on multiplayer hosting for Thunder Horse Racing and dedicated servers on Animalia.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              },
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "AWS EC2",
+            "level": "Additional familiarity",
+            "evidence": "Cloud compute for application or game hosting.",
+            "links": [],
+            "aliases": [
+              "Amazon EC2",
+              "Elastic Compute Cloud"
+            ]
+          },
+          {
+            "name": "AWS GameLift",
+            "level": "Additional familiarity",
+            "evidence": "Managed infrastructure for multiplayer game servers.",
+            "links": [],
+            "aliases": [
+              "Amazon GameLift"
+            ]
+          },
+          {
+            "name": "Dedicated server deployment",
+            "level": "Additional familiarity",
+            "evidence": "Deployment of dedicated multiplayer server builds.",
+            "links": []
+          },
+          {
+            "name": "Server configuration",
+            "level": "Additional familiarity",
+            "evidence": "Configuration of multiplayer server environments.",
+            "links": []
+          },
+          {
+            "name": "Matchmaking",
+            "level": "Additional familiarity",
+            "evidence": "Routing players into multiplayer sessions.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Backend communication & persistence",
+        "description": "Connect client actions to backend APIs and persistent data.",
+        "items": [
+          {
+            "name": "SQL",
+            "level": "Production experience",
+            "evidence": "Worked with SQL-backed data on Animalia.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "Custom backend integration & APIs",
+            "level": "Production experience",
+            "evidence": "Connected live multiplayer systems to a custom backend and integrated platform services.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Authentication & databases",
+            "level": "Production experience",
+            "evidence": "Built admin/player authentication for WebGL and worked with Firebase-backed game data and social sign-in.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              }
+            ]
+          },
+          {
+            "name": "Persistent player data",
+            "level": "Production experience",
+            "evidence": "Implemented browser-game player/session persistence and worked on live racing progression.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "REST APIs",
+            "level": "Additional familiarity",
+            "evidence": "Request-based communication with backend endpoints.",
+            "links": [],
+            "aliases": [
+              "REST"
+            ]
+          },
+          {
+            "name": "WebSockets",
+            "level": "Additional familiarity",
+            "evidence": "Persistent client–server connections.",
+            "links": []
+          },
+          {
+            "name": "HTTP requests",
+            "level": "Additional familiarity",
+            "evidence": "HTTP request workflows for service integration.",
+            "links": [],
+            "aliases": [
+              "HTTP"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PlayFab services",
+        "description": "PlayFab feature work spans identity, player data and economy.",
+        "items": [
+          {
+            "name": "PlayFab",
+            "level": "Production experience",
+            "evidence": "Worked with PlayFab services for a multiplayer PC card game.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ]
+          },
+          {
+            "name": "PlayFab Authentication",
+            "level": "Additional familiarity",
+            "evidence": "PlayFab sign-in and player identity.",
+            "links": []
+          },
+          {
+            "name": "PlayFab Player Data",
+            "level": "Additional familiarity",
+            "evidence": "Player data storage and retrieval in PlayFab.",
+            "links": []
+          },
+          {
+            "name": "PlayFab Economy",
+            "level": "Additional familiarity",
+            "evidence": "PlayFab economy features and configuration.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Production automation",
+        "description": "Build and delivery workflows that support development and release.",
+        "items": [
+          {
+            "name": "CI/CD",
+            "level": "Additional familiarity",
+            "evidence": "Continuous integration and delivery workflows.",
+            "links": [],
+            "aliases": [
+              "Continuous integration",
+              "Continuous delivery",
+              "Continuous deployment"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Firebase Ecosystem",
+    "groups": [
+      {
+        "title": "Firebase",
+        "description": "Firebase services for identity, storage, analytics, messaging, reliability, configuration and custom Unity WebGL integration.",
+        "items": [
+          {
+            "name": "Firebase Authentication",
+            "level": "Production experience",
+            "evidence": "Implemented WebGL admin/player authentication and worked on Google/Facebook sign-in for a multiplayer mobile game.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              }
+            ]
+          },
+          {
+            "name": "Cloud Firestore",
+            "level": "Production experience",
+            "evidence": "Worked with Firestore on Nexus Arcade.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Firebase database integration",
+            "level": "Production experience",
+            "evidence": "Integrated Firebase-backed data for multiplayer sessions and persistent player state.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              },
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              }
+            ]
+          },
+          {
+            "name": "Firebase Analytics",
+            "level": "Production experience",
+            "evidence": "Integrated Firebase Analytics into a multiplayer mobile card game.",
+            "links": []
+          },
+          {
+            "name": "Firebase in-app notifications",
+            "level": "Production experience",
+            "evidence": "Built Firebase-backed in-game notifications for a mobile racing title.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Custom Firebase integrations for WebGL",
+            "level": "Production experience",
+            "evidence": "Adapted Firebase authentication and persistence for Unity WebGL.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              }
+            ]
+          },
+          {
+            "name": "Realtime Database",
+            "level": "Additional familiarity",
+            "evidence": "Realtime data synchronization and storage.",
+            "links": [],
+            "aliases": [
+              "Firebase Realtime Database"
+            ]
+          },
+          {
+            "name": "Cloud Messaging (FCM)",
+            "level": "Additional familiarity",
+            "evidence": "Firebase message delivery and push-notification workflows.",
+            "links": [],
+            "aliases": [
+              "Firebase Cloud Messaging",
+              "Push notifications"
+            ]
+          },
+          {
+            "name": "Crashlytics",
+            "level": "Additional familiarity",
+            "evidence": "Crash reporting and diagnostics.",
+            "links": [],
+            "aliases": [
+              "Firebase Crashlytics"
+            ]
+          },
+          {
+            "name": "Remote Config",
+            "level": "Additional familiarity",
+            "evidence": "Configuration updates separate from app releases.",
+            "links": [],
+            "aliases": [
+              "Firebase Remote Config"
+            ]
+          },
+          {
+            "name": "Cloud Functions",
+            "level": "Additional familiarity",
+            "evidence": "Serverless backend functions.",
+            "links": [],
+            "aliases": [
+              "Firebase Cloud Functions"
+            ]
+          },
+          {
+            "name": "Cloud Storage",
+            "level": "Additional familiarity",
+            "evidence": "File and asset storage.",
+            "links": [],
+            "aliases": [
+              "Firebase Cloud Storage",
+              "Cloud Storage for Firebase"
+            ]
+          },
+          {
+            "name": "App Check",
+            "level": "Additional familiarity",
+            "evidence": "App attestation for protected backend access.",
+            "links": [],
+            "aliases": [
+              "Firebase App Check"
+            ]
+          },
+          {
+            "name": "Firebase Hosting",
+            "level": "Additional familiarity",
+            "evidence": "Hosting for web content and applications.",
+            "links": []
+          },
+          {
+            "name": "In-App Messaging",
+            "level": "Additional familiarity",
+            "evidence": "Targeted messages shown within an app.",
+            "links": [],
+            "aliases": [
+              "Firebase In-App Messaging",
+              "FIAM"
+            ]
+          },
+          {
+            "name": "A/B Testing",
+            "level": "Additional familiarity",
+            "evidence": "Controlled experiment workflows.",
+            "links": [],
+            "aliases": [
+              "Firebase A/B Testing",
+              "AB Testing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Monetization & Commercial SDKs",
+    "groups": [
+      {
+        "title": "Advertising & mediation",
+        "description": "Mobile ad SDKs and mediation, with rewarded, interstitial, banner and app-open formats.",
+        "items": [
+          {
+            "name": "Rewarded ads",
+            "level": "Production experience",
+            "evidence": "Built prototype flows for ad-based retries, doubled rewards and cosmetic unlocks.",
+            "links": [],
+            "aliases": [
+              "Rewarded ad flows",
+              "Rewarded video"
+            ]
+          },
+          {
+            "name": "AppLovin MAX",
+            "level": "Additional familiarity",
+            "evidence": "Worked with AppLovin in Android builds and used the MAX SDK.",
+            "links": [],
+            "aliases": [
+              "AppLovin",
+              "MAX mediation"
+            ]
+          },
+          {
+            "name": "Third-party SDK integration",
+            "level": "Production experience",
+            "evidence": "Integrated third-party SDKs while building multiplayer and live-service features.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Google AdMob",
+            "level": "Additional familiarity",
+            "evidence": "Mobile ad integration.",
+            "links": [],
+            "aliases": [
+              "AdMob"
+            ]
+          },
+          {
+            "name": "Google Mobile Ads SDK",
+            "level": "Additional familiarity",
+            "evidence": "Mobile client SDK for ad delivery.",
+            "links": [],
+            "aliases": [
+              "GMA SDK"
+            ]
+          },
+          {
+            "name": "Unity Ads",
+            "level": "Additional familiarity",
+            "evidence": "Unity advertising SDK.",
+            "links": []
+          },
+          {
+            "name": "Unity LevelPlay / ironSource",
+            "level": "Additional familiarity",
+            "evidence": "Ad network mediation.",
+            "links": [],
+            "aliases": [
+              "Unity LevelPlay",
+              "ironSource LevelPlay",
+              "ironSource"
+            ]
+          },
+          {
+            "name": "Ad mediation",
+            "level": "Additional familiarity",
+            "evidence": "Mediation across ad network integrations.",
+            "links": []
+          },
+          {
+            "name": "Interstitial ads",
+            "level": "Additional familiarity",
+            "evidence": "Full-screen advertising format.",
+            "links": []
+          },
+          {
+            "name": "Banner ads",
+            "level": "Additional familiarity",
+            "evidence": "Persistent or anchored ad format.",
+            "links": []
+          },
+          {
+            "name": "App-open ads",
+            "level": "Additional familiarity",
+            "evidence": "Ad format shown when opening or returning to an app.",
+            "links": [],
+            "aliases": [
+              "App open ads"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In-app purchases",
+        "description": "Commerce SDKs and purchase handling across consumables, permanent unlocks and subscriptions.",
+        "items": [
+          {
+            "name": "Unity IAP",
+            "level": "Additional familiarity",
+            "evidence": "Unity’s cross-platform in-app purchase toolkit.",
+            "links": [],
+            "aliases": [
+              "Unity In-App Purchasing"
+            ]
+          },
+          {
+            "name": "Google Play Billing",
+            "level": "Additional familiarity",
+            "evidence": "Android in-app purchases and subscriptions.",
+            "links": []
+          },
+          {
+            "name": "Apple StoreKit",
+            "level": "Additional familiarity",
+            "evidence": "Apple in-app purchases and subscriptions.",
+            "links": [],
+            "aliases": [
+              "StoreKit"
+            ]
+          },
+          {
+            "name": "Consumable purchases",
+            "level": "Additional familiarity",
+            "evidence": "Purchases that can be used and bought again.",
+            "links": []
+          },
+          {
+            "name": "Non-consumable purchases",
+            "level": "Additional familiarity",
+            "evidence": "Purchases that persist as entitlements.",
+            "links": [],
+            "aliases": [
+              "Nonconsumable purchases"
+            ]
+          },
+          {
+            "name": "Subscriptions",
+            "level": "Additional familiarity",
+            "evidence": "Recurring purchase access.",
+            "links": []
+          },
+          {
+            "name": "Purchase restoration",
+            "level": "Additional familiarity",
+            "evidence": "Restoring previously owned entitlements.",
+            "links": [],
+            "aliases": [
+              "Restore purchases"
+            ]
+          },
+          {
+            "name": "Receipt validation",
+            "level": "Additional familiarity",
+            "evidence": "Purchase receipt verification.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Consent & platform privacy",
+        "description": "Consent and privacy prompts for commercial mobile integrations.",
+        "items": [
+          {
+            "name": "Consent management",
+            "level": "Additional familiarity",
+            "evidence": "Consent and preference handling for mobile SDK integrations.",
+            "links": []
+          },
+          {
+            "name": "App Tracking Transparency (ATT)",
+            "level": "Additional familiarity",
+            "evidence": "Apple’s tracking authorization workflow.",
+            "links": [],
+            "aliases": [
+              "ATT",
+              "App Tracking Transparency"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Platform Services & Social Integration",
+    "groups": [
+      {
+        "title": "Mobile games services",
+        "description": "Apple and Google game platform integrations.",
+        "items": [
+          {
+            "name": "Apple Game Center",
+            "level": "Production experience",
+            "evidence": "Integrated Apple social features on two released iOS games; prior records document leaderboard and achievement work.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ],
+            "aliases": [
+              "Apple social features",
+              "Game Center"
+            ]
+          },
+          {
+            "name": "Google Play Games Services",
+            "level": "Additional familiarity",
+            "evidence": "Google platform game and social services.",
+            "links": [],
+            "aliases": [
+              "Google social services",
+              "Google Play Games",
+              "PGS"
+            ]
+          },
+          {
+            "name": "Achievements",
+            "level": "Production experience",
+            "evidence": "Worked with platform achievement integration.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ]
+          },
+          {
+            "name": "Leaderboards",
+            "level": "Production experience",
+            "evidence": "Implemented global leaderboards and worked with platform leaderboards.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Player identity & social integration",
+        "description": "Meta social features, platform sign-in, invitations and direct joining.",
+        "items": [
+          {
+            "name": "Meta platform services",
+            "level": "Production experience",
+            "evidence": "Integrated Meta friends, invitations, social messaging, global scores and event features.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Google & Facebook authentication",
+            "level": "Production experience",
+            "evidence": "Worked with Google/Facebook sign-in and Firebase authentication on mobile poker.",
+            "links": [
+              {
+                "label": "Texas Holdem",
+                "href": "work/texas-holdem/"
+              }
+            ]
+          },
+          {
+            "name": "Social messaging, friends & invitations",
+            "level": "Production experience",
+            "evidence": "Integrated native Meta friends messaging and in-game multiplayer invitations.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              }
+            ]
+          },
+          {
+            "name": "Deep linking",
+            "level": "Production experience",
+            "evidence": "Built deep-link joining for online and co-located rooms.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Publishing & Distribution",
+    "groups": [
+      {
+        "title": "Storefronts & testing",
+        "description": "Store dashboards, submission workflows, test tracks and shipped-project experience.",
+        "items": [
+          {
+            "name": "iOS release projects",
+            "level": "Production experience",
+            "evidence": "Developed gameplay and production systems for two released iOS games.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ]
+          },
+          {
+            "name": "Meta Quest release project",
+            "level": "Production experience",
+            "evidence": "Developed and integrated gameplay and platform features for the released Nexus Arcade.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Unity WebGL delivery",
+            "level": "Production experience",
+            "evidence": "Built a WebGL multiplayer game and adapted its Firebase integrations for browser delivery.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              }
+            ]
+          },
+          {
+            "name": "Google Play Console",
+            "level": "Additional familiarity",
+            "evidence": "Android store administration and testing tracks.",
+            "links": [],
+            "aliases": [
+              "Play Console"
+            ]
+          },
+          {
+            "name": "App Store Connect",
+            "level": "Additional familiarity",
+            "evidence": "Apple distribution and store workflows.",
+            "links": []
+          },
+          {
+            "name": "TestFlight",
+            "level": "Additional familiarity",
+            "evidence": "iOS beta distribution and tester workflows.",
+            "links": []
+          },
+          {
+            "name": "Meta Developer Dashboard",
+            "level": "Additional familiarity",
+            "evidence": "Meta application and developer workflows.",
+            "links": [],
+            "aliases": [
+              "Meta developer tools",
+              "Meta developer console"
+            ]
+          },
+          {
+            "name": "Store submission",
+            "level": "Additional familiarity",
+            "evidence": "Preparing and submitting application builds.",
+            "links": []
+          },
+          {
+            "name": "Internal & closed testing",
+            "level": "Additional familiarity",
+            "evidence": "Distribution of test builds to internal or closed tester groups.",
+            "links": [],
+            "aliases": [
+              "Internal testing",
+              "Closed testing"
+            ]
+          },
+          {
+            "name": "Release management",
+            "level": "Additional familiarity",
+            "evidence": "Managing application builds through release stages.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Build formats & signing",
+        "description": "Native build tooling, application signing and distribution artifacts.",
+        "items": [
+          {
+            "name": "Android APK builds",
+            "level": "Production experience",
+            "evidence": "Prepared Android APKs and resolved Gradle build issues on a Unity prototype.",
+            "links": [],
+            "aliases": [
+              "APK",
+              "APK builds"
+            ]
+          },
+          {
+            "name": "Android signing & keystores",
+            "level": "Additional familiarity",
+            "evidence": "Application signing with Android keystores.",
+            "links": [],
+            "aliases": [
+              "Android signing",
+              "Android keystores"
+            ]
+          },
+          {
+            "name": "iOS signing & provisioning",
+            "level": "Additional familiarity",
+            "evidence": "Signing and provisioning for iOS builds.",
+            "links": [],
+            "aliases": [
+              "iOS signing",
+              "iOS provisioning",
+              "Provisioning profiles"
+            ]
+          },
+          {
+            "name": "Android App Bundles (AAB)",
+            "level": "Additional familiarity",
+            "evidence": "Android bundle format for app distribution.",
+            "links": [],
+            "aliases": [
+              "AAB",
+              "Android App Bundle"
+            ]
+          },
+          {
+            "name": "Xcode",
+            "level": "Additional familiarity",
+            "evidence": "Apple build and signing workflows.",
+            "links": []
+          },
+          {
+            "name": "Android Studio",
+            "level": "Additional familiarity",
+            "evidence": "Android development and packaging workflows.",
+            "links": []
+          },
+          {
+            "name": "Gradle",
+            "level": "Production experience",
+            "evidence": "Resolved Gradle build issues while preparing a Unity Android APK.",
+            "links": [],
+            "aliases": [
+              "Android Gradle workflow"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Live Operations",
+    "groups": [
+      {
+        "title": "Events, player stats & progression",
+        "description": "Live competitions, persistent progression, player stats and rewards.",
+        "items": [
+          {
+            "name": "Live events & championships",
+            "level": "Production experience",
+            "evidence": "Built events and championship features for a six-round arcade competition and four multiplayer racing modes.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-live-services"
+              }
+            ]
+          },
+          {
+            "name": "Runtime leaderboards & player statistics",
+            "level": "Production experience",
+            "evidence": "Tracked per-game and overall stats, objectives and worldwide round high scores.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Rewards & progression",
+            "level": "Production experience",
+            "evidence": "Built objective rewards and gifting and worked on persistent racing progression.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              },
+              {
+                "label": "Ball Bash",
+                "href": "work/ball-bash/"
+              }
+            ]
+          },
+          {
+            "name": "Event calendars",
+            "level": "Production experience",
+            "evidence": "Integrated live calendars and events into an iOS simulation.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Localization & community",
+        "description": "Localize game content and support players during live operations.",
+        "items": [
+          {
+            "name": "Localization",
+            "level": "Production experience",
+            "evidence": "Implemented localization for Thunder Horse Racing.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Community management",
+            "level": "Production experience",
+            "evidence": "Managed the Nexus Arcade player community as part of live operations.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "UI & UX Implementation",
+    "groups": [
+      {
+        "title": "Game UI & onboarding",
+        "description": "Connect game rules and ongoing state to readable interfaces, contextual screens and interactive tutorials.",
+        "items": [
+          {
+            "name": "Game UI & HUDs",
+            "level": "Core expertise",
+            "evidence": "Built Animalia’s game UI and shooting screens around game state and player actions.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-ui-ux-implementation-onboarding"
+              }
+            ],
+            "aliases": [
+              "Game UI",
+              "HUDs",
+              "HUD"
+            ]
+          },
+          {
+            "name": "Interactive tutorials & onboarding",
+            "level": "Core expertise",
+            "evidence": "Built interactive card-game tutorials, boxing lessons and tutorials for four racing modes.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Deck-building interfaces",
+            "level": "Production experience",
+            "evidence": "Built the game UI for a card game with custom deck building.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              }
+            ],
+            "aliases": [
+              "Deck building",
+              "Custom decks"
+            ]
+          },
+          {
+            "name": "Online UI",
+            "level": "Production experience",
+            "evidence": "Worked on UI for persistent online racing features and multiplayer sessions.",
+            "links": [
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "Contextual landing pages",
+            "level": "Production experience",
+            "evidence": "Built Shooting Arena contextual landing pages.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          },
+          {
+            "name": "Gameplay feedback",
+            "level": "Production experience",
+            "evidence": "Integrated sound feedback into interactive boxing lessons and progression.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Unity UI frameworks",
+        "description": "Text and interface frameworks used to build Unity application and game UI.",
+        "items": [
+          {
+            "name": "TextMeshPro",
+            "level": "Additional familiarity",
+            "evidence": "Text rendering for Unity interfaces.",
+            "links": [],
+            "aliases": [
+              "TMP",
+              "Text Mesh Pro"
+            ]
+          },
+          {
+            "name": "uGUI",
+            "level": "Additional familiarity",
+            "evidence": "Canvas-based Unity UI.",
+            "links": [],
+            "aliases": [
+              "Unity UI",
+              "Unity GUI"
+            ]
+          },
+          {
+            "name": "UI Toolkit",
+            "level": "Additional familiarity",
+            "evidence": "Unity UI and editor interface framework.",
+            "links": [],
+            "aliases": [
+              "Unity UI Toolkit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Lighting & Presentation",
+    "groups": [
+      {
+        "title": "Scene lighting & composition",
+        "description": "Environment presentation through lighting, scene layout and rendering effects.",
+        "items": [
+          {
+            "name": "Environment lighting & setup",
+            "level": "Production experience",
+            "evidence": "Set up lighting for emergency-game environments and worked on lighting in Maze.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-lighting-environment-setup"
+              }
+            ]
+          },
+          {
+            "name": "Scene management",
+            "level": "Production experience",
+            "evidence": "Managed 10 environments through additive Unity scenes and a shared gameplay core.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Built-in Render Pipeline",
+            "level": "Additional familiarity",
+            "evidence": "Unity’s built-in rendering pipeline.",
+            "links": [],
+            "aliases": [
+              "Built-in RP",
+              "BiRP"
+            ]
+          },
+          {
+            "name": "HDRP",
+            "level": "Additional familiarity",
+            "evidence": "Unity High Definition Render Pipeline.",
+            "links": [],
+            "aliases": [
+              "High Definition Render Pipeline"
+            ]
+          },
+          {
+            "name": "VFX Graph",
+            "level": "Additional familiarity",
+            "evidence": "Node-based Unity visual effects.",
+            "links": [],
+            "aliases": [
+              "Visual Effect Graph",
+              "Unity VFX Graph"
+            ]
+          },
+          {
+            "name": "Particle Systems",
+            "level": "Additional familiarity",
+            "evidence": "Particle-based visual presentation.",
+            "links": [],
+            "aliases": [
+              "Unity Particle System"
+            ]
+          },
+          {
+            "name": "Post-processing",
+            "level": "Additional familiarity",
+            "evidence": "Camera and scene effects after rendering.",
+            "links": [],
+            "aliases": [
+              "Post processing"
+            ]
+          },
+          {
+            "name": "Light baking",
+            "level": "Additional familiarity",
+            "evidence": "Precomputed scene lighting.",
+            "links": [],
+            "aliases": [
+              "Baked lighting"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cameras, cinematics & animation",
+        "description": "Cameras, animation frameworks, rigs, tweens and Timeline sequences.",
+        "items": [
+          {
+            "name": "Unity Timeline, cutscenes & cinematics",
+            "level": "Production experience",
+            "evidence": "Created scene-specific cutscenes using Unity Timeline.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-timeline-cinematics-animation"
+              }
+            ],
+            "aliases": [
+              "Unity Timeline",
+              "Timeline",
+              "Cutscenes",
+              "Cinematics"
+            ]
+          },
+          {
+            "name": "Animation integration",
+            "level": "Production experience",
+            "evidence": "Integrated animation with gameplay in Maze.",
+            "links": [
+              {
+                "label": "Maze",
+                "href": "work/maze/"
+              }
+            ]
+          },
+          {
+            "name": "Cinemachine",
+            "level": "Additional familiarity",
+            "evidence": "Camera tooling and camera behaviors.",
+            "links": []
+          },
+          {
+            "name": "Animator / Mecanim",
+            "level": "Additional familiarity",
+            "evidence": "Unity animation state and playback.",
+            "links": [],
+            "aliases": [
+              "Unity Animator",
+              "Mecanim"
+            ]
+          },
+          {
+            "name": "Animation Rigging",
+            "level": "Additional familiarity",
+            "evidence": "Runtime animation constraints and rigging.",
+            "links": []
+          },
+          {
+            "name": "DOTween",
+            "level": "Additional familiarity",
+            "evidence": "Tween-based animation and transitions.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Optimization & Development Workflow",
+    "groups": [
+      {
+        "title": "Profiling & debugging",
+        "description": "Tools for analyzing runtime behavior, rendering, physics, memory and Android performance.",
+        "items": [
+          {
+            "name": "Debugging & build troubleshooting",
+            "level": "Production experience",
+            "evidence": "Fixed collision and gameplay bugs, resolved Gradle build failures, and reviewed Android input logs and device captures in prototype testing.",
+            "links": []
+          },
+          {
+            "name": "Unity Profiler",
+            "level": "Additional familiarity",
+            "evidence": "Unity runtime profiling.",
+            "links": []
+          },
+          {
+            "name": "Memory Profiler",
+            "level": "Additional familiarity",
+            "evidence": "Memory profiling and allocation analysis.",
+            "links": [],
+            "aliases": [
+              "Unity Memory Profiler"
+            ]
+          },
+          {
+            "name": "Frame Debugger",
+            "level": "Additional familiarity",
+            "evidence": "Inspection of rendering events and draw calls.",
+            "links": [],
+            "aliases": [
+              "Unity Frame Debugger"
+            ]
+          },
+          {
+            "name": "Physics Debugger",
+            "level": "Additional familiarity",
+            "evidence": "Inspection of physics interactions and colliders.",
+            "links": [],
+            "aliases": [
+              "Unity Physics Debugger"
+            ]
+          },
+          {
+            "name": "Android Studio Profiler",
+            "level": "Additional familiarity",
+            "evidence": "Android application performance analysis.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Runtime & rendering optimization",
+        "description": "Memory, CPU and rendering techniques for improving runtime performance.",
+        "items": [
+          {
+            "name": "Runtime & mobile optimization",
+            "level": "Production experience",
+            "evidence": "Worked on mobile game stability and runtime performance and optimized racing AI.",
+            "links": [
+              {
+                "label": "Rock Paper Scissors IO",
+                "href": "work/rock-paper-scissors-io/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              },
+              {
+                "label": "Engineering showcase",
+                "href": "engineering/#system-optimization-stability"
+              }
+            ],
+            "aliases": [
+              "Runtime optimization",
+              "Mobile performance optimization",
+              "Mobile optimization"
+            ]
+          },
+          {
+            "name": "Resource management",
+            "level": "Production experience",
+            "evidence": "Reused the simulation core across 10 environments rather than duplicating it.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              }
+            ]
+          },
+          {
+            "name": "Draw call optimization",
+            "level": "Additional familiarity",
+            "evidence": "Render submission and batching considerations.",
+            "links": [],
+            "aliases": [
+              "Draw calls"
+            ]
+          },
+          {
+            "name": "Garbage collection optimization",
+            "level": "Additional familiarity",
+            "evidence": "Allocation and garbage collection considerations.",
+            "links": [],
+            "aliases": [
+              "Garbage collection",
+              "GC optimization"
+            ]
+          },
+          {
+            "name": "Memory optimization",
+            "level": "Additional familiarity",
+            "evidence": "Reducing and managing runtime memory use.",
+            "links": []
+          },
+          {
+            "name": "Texture compression",
+            "level": "Additional familiarity",
+            "evidence": "Texture formats and compression for asset budgets.",
+            "links": []
+          },
+          {
+            "name": "Shader optimization",
+            "level": "Additional familiarity",
+            "evidence": "Shader performance considerations.",
+            "links": []
+          },
+          {
+            "name": "Occlusion culling",
+            "level": "Additional familiarity",
+            "evidence": "Reduce rendering work by culling occluded objects.",
+            "links": []
+          },
+          {
+            "name": "LOD systems",
+            "level": "Additional familiarity",
+            "evidence": "Level-of-detail selection for rendering.",
+            "links": [],
+            "aliases": [
+              "LOD",
+              "Level of detail"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Version control & collaboration",
+        "description": "Source management and practical tools for collaborating on software projects.",
+        "items": [
+          {
+            "name": "Git",
+            "level": "Production experience",
+            "evidence": "Used Git in Unity development and keeps the portfolio source under Git version control.",
+            "links": [],
+            "aliases": [
+              "Git & version control",
+              "Version control"
+            ]
+          },
+          {
+            "name": "GitHub",
+            "level": "Additional familiarity",
+            "evidence": "Repository hosting and collaboration.",
+            "links": []
+          },
+          {
+            "name": "GitHub Desktop",
+            "level": "Additional familiarity",
+            "evidence": "Desktop Git workflow and repository management.",
+            "links": []
+          },
+          {
+            "name": "Git LFS",
+            "level": "Additional familiarity",
+            "evidence": "Large binary asset versioning.",
+            "links": [],
+            "aliases": [
+              "Git Large File Storage"
+            ]
+          },
+          {
+            "name": "Bitbucket",
+            "level": "Additional familiarity",
+            "evidence": "Repository hosting and collaboration.",
+            "links": []
+          },
+          {
+            "name": "Plastic SCM / Unity Version Control",
+            "level": "Additional familiarity",
+            "evidence": "Unity-oriented source and asset version control.",
+            "links": [],
+            "aliases": [
+              "Plastic SCM",
+              "Unity Version Control",
+              "UVCS"
+            ]
+          },
+          {
+            "name": "Jira",
+            "level": "Additional familiarity",
+            "evidence": "Issue tracking and team planning.",
+            "links": []
+          },
+          {
+            "name": "Trello",
+            "level": "Additional familiarity",
+            "evidence": "Board-based project planning.",
+            "links": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Additional Unity Systems and Production Tools",
+    "groups": [
+      {
+        "title": "Unity authoring & extensibility",
+        "description": "Editor extensions, tests, CPU-side acceleration and small data utilities.",
+        "items": [
+          {
+            "name": "PlayerPrefs",
+            "level": "Production experience",
+            "evidence": "Implemented persistent coin balances and cosmetic unlocks for a Unity Android prototype.",
+            "links": []
+          },
+          {
+            "name": "UML",
+            "level": "Additional familiarity",
+            "evidence": "Modeling system structure and relationships.",
+            "links": []
+          },
+          {
+            "name": "Custom Editor tools",
+            "level": "Additional familiarity",
+            "evidence": "Unity Editor extensions and project tooling.",
+            "links": [],
+            "aliases": [
+              "Unity Editor tooling",
+              "Custom Editor"
+            ]
+          },
+          {
+            "name": "Unity Test Framework",
+            "level": "Additional familiarity",
+            "evidence": "Unity test authoring and execution.",
+            "links": [],
+            "aliases": [
+              "Edit Mode tests",
+              "Play Mode tests"
+            ]
+          },
+          {
+            "name": "Jobs / Burst",
+            "level": "Additional familiarity",
+            "evidence": "Unity Jobs and Burst tooling for CPU-side work.",
+            "links": [],
+            "aliases": [
+              "Unity Job System",
+              "Unity Jobs",
+              "Burst",
+              "Burst Compiler"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Input & device diagnostics",
+        "description": "Unity input systems and Android debugging or build support.",
+        "items": [
+          {
+            "name": "Android Logcat",
+            "level": "Additional familiarity",
+            "evidence": "Used device logs and touch captures for Android controller validation.",
+            "links": [],
+            "aliases": [
+              "Android device logs",
+              "logcat"
+            ]
+          },
+          {
+            "name": "Legacy Input Manager",
+            "level": "Additional familiarity",
+            "evidence": "Unity’s original input workflow.",
+            "links": [],
+            "aliases": [
+              "Unity Input Manager",
+              "Legacy Input"
+            ]
+          },
+          {
+            "name": "New Input System",
+            "level": "Additional familiarity",
+            "evidence": "Action-based Unity input tooling.",
+            "links": [],
+            "aliases": [
+              "Unity Input System",
+              "Input System"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "IDEs & API tooling",
+        "description": "Tools for code editing, development and API testing.",
+        "items": [
+          {
+            "name": "Visual Studio",
+            "level": "Additional familiarity",
+            "evidence": "IDE for software and Unity development.",
+            "links": []
+          },
+          {
+            "name": "Visual Studio Code",
+            "level": "Additional familiarity",
+            "evidence": "Editor for programming and supporting tools.",
+            "links": [],
+            "aliases": [
+              "VS Code",
+              "VSCode"
+            ]
+          },
+          {
+            "name": "JetBrains Rider",
+            "level": "Additional familiarity",
+            "evidence": "IDE for C# and Unity development.",
+            "links": [],
+            "aliases": [
+              "Rider"
+            ]
+          },
+          {
+            "name": "Postman",
+            "level": "Additional familiarity",
+            "evidence": "API request development and testing.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "title": "Supporting design & asset tools",
+        "description": "Supporting tools used alongside gameplay engineering, not specialist art or design roles.",
+        "items": [
+          {
+            "name": "Blender",
+            "level": "Additional familiarity",
+            "evidence": "Supporting work with 3D assets.",
+            "links": []
+          },
+          {
+            "name": "Figma",
+            "level": "Additional familiarity",
+            "evidence": "Supporting collaboration on layouts and interface assets.",
+            "links": []
+          },
+          {
+            "name": "Photoshop",
+            "level": "Additional familiarity",
+            "evidence": "Supporting work with image assets.",
+            "links": [],
+            "aliases": [
+              "Adobe Photoshop"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Platforms",
+    "groups": [
+      {
+        "title": "Desktop, mobile & browser",
+        "description": "Projects across mobile, desktop and the web.",
+        "items": [
+          {
+            "name": "Android",
+            "level": "Production experience",
+            "evidence": "Developed mobile gameplay and prepared Unity APK builds for Android.",
+            "links": [
+              {
+                "label": "Rock Paper Scissors IO",
+                "href": "work/rock-paper-scissors-io/"
+              },
+              {
+                "label": "Thunder Horse Racing",
+                "href": "work/thunder-horse-racing/"
+              }
+            ]
+          },
+          {
+            "name": "iOS",
+            "level": "Production experience",
+            "evidence": "Developed gameplay, vehicle controls and platform features for two released iOS games.",
+            "links": [
+              {
+                "label": "Emergency Ops: Drive to Rescue",
+                "href": "work/emergency-ops/"
+              },
+              {
+                "label": "Skid Rush - Car Race",
+                "href": "work/skid-rush/"
+              }
+            ]
+          },
+          {
+            "name": "PC",
+            "level": "Production experience",
+            "evidence": "Built game systems for a multiplayer PC card game and a competitive shooter prototype.",
+            "links": [
+              {
+                "label": "Animalia",
+                "href": "work/animalia/"
+              },
+              {
+                "label": "Lost Soul District",
+                "href": "work/lost-soul-district/"
+              }
+            ]
+          },
+          {
+            "name": "WebGL",
+            "level": "Production experience",
+            "evidence": "Built a turn-based multiplayer board game for the browser.",
+            "links": [
+              {
+                "label": "Can You Retire?",
+                "href": "work/can-you-retire/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Headset & spatial platforms",
+        "description": "Headset-based virtual and mixed-reality work.",
+        "items": [
+          {
+            "name": "VR & mixed reality",
+            "level": "Production experience",
+            "evidence": "Built physical-to-virtual transitions and mixed-reality interactions on Meta Quest.",
+            "links": [
+              {
+                "label": "Nexus Arcade",
+                "href": "work/nexus-arcade/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
