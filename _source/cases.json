@@ -47,7 +47,7 @@
     "image": "/project-images/Nexus_Arcade.png",
     "alt": "Nexus Arcade mixed-reality game artwork",
     "video": "/videos/Nexus_Arcade.mp4",
-    "poster": "/project-images/nexus-gameplay-frame.jpg",
+    "poster": "/project-images/nexus-gameplay-frame.webp",
     "proof": "https://www.meta.com/en-gb/experiences/nexus-arcade-in-mixed-reality/6962116033836064/",
     "proofLabel": "View Meta Quest listing",
     "cardProof": "Built the physics-based throw and synchronized dynamically assigned lanes in Photon Fusion.",
@@ -99,7 +99,7 @@
       "RCC",
       "Timeline"
     ],
-    "image": "/project-images/Emergency_Ops.png",
+    "image": "/project-images/Emergency_Ops.webp",
     "alt": "Emergency Ops iOS game artwork",
     "proof": "https://apps.apple.com/uy/app/emergency-ops-drive-to-rescue/id6748608256",
     "proofLabel": "View App Store listing",
@@ -149,7 +149,7 @@
       "PlayFab",
       "Addressables"
     ],
-    "image": "/project-images/Animalia.PNG",
+    "image": "/project-images/Animalia.webp",
     "alt": "Animalia collectible card game artwork",
     "video": "/videos/Animalia.mp4",
     "proof": "https://animalia.games/",
@@ -196,7 +196,7 @@
       "Opponent AI",
       "Procedural generation"
     ],
-    "image": "/project-images/SkidRush.png",
+    "image": "/project-images/SkidRush.webp",
     "alt": "Skid Rush racing game artwork",
     "proof": "https://apps.apple.com/us/app/skid-rush-car-race/id6748746985",
     "proofLabel": "View App Store listing",

@@ -3,10 +3,12 @@ import shutil
 from pathlib import Path
 from html import escape as E
 from urllib.parse import quote
+import os
 
 HERE = Path(__file__).resolve().parent
 DEST = HERE.parent / 'site'
 ROOT = '/portfolio/'
+VIDEO_ROOT = os.environ.get('PORTFOLIO_VIDEO_ROOT', ROOT + 'videos/')
 CANON = 'https://usama-hassan-944.github.io'
 RESUME = ROOT+'resume/Usama%20Resume.pdf'
 LINKS = [('LinkedIn','https://www.linkedin.com/in/usama-hassan-505b3a1a4/'),('GitHub','https://github.com/Usama-Hassan-944'),('Email','mailto:usamahassan944@gmail.com')]
@@ -28,7 +30,9 @@ TECH = [
 ('Multiplayer','Photon Fusion, Photon PUN 2, Netcode for GameObjects, Unity Multiplay'),
 ('Mixed reality','Meta Quest, Meta XR SDK, MR Utility Kit, spatial anchors'),
 ('Architecture & services','Zenject, UniRx, Addressables, PlayFab, Firebase, AWS')]
-def path(s): return ROOT + quote(s.lstrip('/'),safe='/')
+def path(s):
+    if s.startswith('/videos/'): return VIDEO_ROOT + quote(s.removeprefix('/videos/'))
+    return ROOT + quote(s.lstrip('/'),safe='/')
 def url(p): return ROOT+'work/'+p['slug']+'/'
 def link(h,t,cls='',more=''): return f'<a class="{cls}" href="{E(h)}"{more}>{E(t)}</a>'
 def download(label): return link(RESUME,label,'button',' download="Usama Hassan - Unity Developer Resume.pdf"')
