@@ -10,7 +10,7 @@
       "artwork": "media/nexus-arcade.webp",
       "artworkSource": "Verified frame from public Nexus Arcade gameplay",
       "video": "media/nexus-arcade.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 11109808,
       "durationSeconds": 119.98,
       "streams": [
@@ -26,7 +26,11 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://cdn.jsdelivr.net/gh/Usama-Hassan-944/portfolio-legacy@133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Nexus_Arcade.mp4",
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Nexus_Arcade.mp4"
+      ]
     },
     {
       "slug": "emergency-ops",
@@ -50,7 +54,7 @@
       "artwork": "media/animalia.webp",
       "artworkSource": "Public legacy portfolio project artwork",
       "video": "media/animalia.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 11557235,
       "durationSeconds": 341.46,
       "streams": [
@@ -66,7 +70,10 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Animalia.mp4"
+      ]
     },
     {
       "slug": "thunder-horse-racing",
@@ -86,7 +93,7 @@
       "artwork": "media/can-you-retire.webp",
       "artworkSource": "Public legacy portfolio project artwork",
       "video": "media/can-you-retire.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 9791878,
       "durationSeconds": 430.15,
       "streams": [
@@ -102,7 +109,10 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/CanYouRetire.mp4"
+      ]
     },
     {
       "slug": "texas-holdem",
@@ -110,7 +120,7 @@
       "artwork": "media/texas-holdem.webp",
       "artworkSource": "Public legacy portfolio project artwork",
       "video": "media/texas-holdem.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 1047640,
       "durationSeconds": 239.28,
       "streams": [
@@ -126,7 +136,11 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://cdn.jsdelivr.net/gh/Usama-Hassan-944/portfolio-legacy@133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/TexasHoldem.mp4",
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/TexasHoldem.mp4"
+      ]
     },
     {
       "slug": "maze",
@@ -134,7 +148,7 @@
       "artwork": "media/maze.webp",
       "artworkSource": "Public legacy portfolio project artwork",
       "video": "media/maze.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 6218317,
       "durationSeconds": 185.45,
       "streams": [
@@ -150,7 +164,10 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Maze.mp4"
+      ]
     },
     {
       "slug": "ball-bash",
@@ -158,7 +175,7 @@
       "artwork": "media/ball-bash.webp",
       "artworkSource": "Public legacy portfolio project artwork",
       "video": "media/ball-bash.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 3226621,
       "durationSeconds": 169.3,
       "streams": [
@@ -174,7 +191,11 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://cdn.jsdelivr.net/gh/Usama-Hassan-944/portfolio-legacy@133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/BallBash.mp4",
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/BallBash.mp4"
+      ]
     },
     {
       "slug": "ophelia",
@@ -182,7 +203,7 @@
       "artwork": "media/ophelia.webp",
       "artworkSource": "Public legacy portfolio project artwork",
       "video": "media/ophelia.mp4",
-      "status": "Full local MP4",
+      "status": "Full original MP4, embedded natively in production; local encode for verification.",
       "bytes": 23414341,
       "durationSeconds": 313.35,
       "streams": [
@@ -198,7 +219,10 @@
           "profile": "LC"
         }
       ],
-      "faststart": true
+      "faststart": true,
+      "productionSources": [
+        "https://raw.githubusercontent.com/Usama-Hassan-944/portfolio-legacy/133bc75843fbfe0722748273f92eabb5ec53e592/public/videos/Ophelia.mp4"
+      ]
     },
     {
       "slug": "rock-paper-scissors-io",

@@ -111,7 +111,7 @@
     for (const toggle of toggles) {
       toggle.hidden = reduced.matches;
       toggle.setAttribute('aria-pressed', String(paused));
-      const label = toggle.querySelector('[data-motion-label]');
+      const label = toggle.querySelector('[data-motion-label]') || toggle;
       if (label) label.textContent = paused ? 'Resume motion' : 'Pause motion';
     }
     invalidate();
