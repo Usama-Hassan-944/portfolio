@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "nexus-arcade",
+    "name": "Nexus Arcade",
+    "platform": "Meta Quest",
+    "kind": "Mixed reality · Multiplayer",
+    "role": "Gameplay and multiplayer development",
+    "studio": "Nexus Dev Studio",
+    "tagline": "Multiple bowling lanes. One shared room.",
+    "intro": "A released Meta Quest arcade with solo, co-located, and online play. I developed Shooting Arena, Ten Pin Bowling, and Boxing and built gameplay controllers for the three modes.",
+    "overview": "A room needed to support multiple bowling lanes without giving every player a predefined slot. The throw also had to feel natural as a physical interaction in mixed reality.",
+    "engineering": [
+      {
+        "title": "Physics-driven throw",
+        "body": "Built the bowling controller from scratch, from the player’s throw to the physics-driven ball interaction."
+      },
+      {
+        "title": "Dynamic lane assignment",
+        "body": "Used Photon Fusion to allocate and synchronize multiple lanes in a single room based on connected players, rather than using fixed slots."
+      },
+      {
+        "title": "Mixed-reality interactions",
+        "body": "Implemented walk-through transitions between mixed and virtual reality, Meta Avatar synchronization, and multiplayer voice chat."
+      },
+      {
+        "title": "Boxing and live features",
+        "body": "Built the boxing coach, training, combat, and ranking systems. Integrated Meta social features and implemented live events, championships, and leaderboards."
+      }
+    ],
+    "flow": [
+      "Player joins room",
+      "A lane is assigned dynamically",
+      "Photon Fusion syncs lane state"
+    ],
+    "facts": [
+      "3 arcade modes developed",
+      "Solo, co-located, and online play"
+    ],
+    "stack": [
+      "Unity",
+      "C#",
+      "Photon Fusion",
+      "Meta XR SDK",
+      "MR Utility Kit",
+      "Spatial Anchors"
+    ],
+    "image": "/project-images/Nexus_Arcade.png",
+    "alt": "Nexus Arcade mixed-reality game artwork",
+    "video": "/videos/Nexus_Arcade.mp4",
+    "poster": "/project-images/nexus-gameplay-frame.jpg",
+    "proof": "https://www.meta.com/en-gb/experiences/nexus-arcade-in-mixed-reality/6962116033836064/",
+    "proofLabel": "View Meta Quest listing",
+    "cardProof": "Built the physics-based throw and synchronized dynamically assigned lanes in Photon Fusion.",
+    "posterAlt": "Gameplay frame showing a bowling lane in Nexus Arcade",
+    "outcome": "Multiple bowling lanes in one room, without fixed slots."
+  },
+  {
+    "slug": "emergency-ops",
+    "name": "Emergency Ops: Drive to Rescue",
+    "platform": "iOS",
+    "kind": "Simulation · Gameplay AI",
+    "role": "Simulation and gameplay development",
+    "tagline": "Checkout state survives an app restart.",
+    "intro": "I built the supermarket simulation from scratch, including customer AI, item pickup, checkout queues, inventory, shelf allocation, and order delivery.",
+    "overview": "Saving inventory alone wasn’t enough. A restart also had to restore what customers were carrying and where they were in the checkout queue.",
+    "engineering": [
+      {
+        "title": "Restart-safe customer state",
+        "body": "Persisted queue positions and basket contents so customers could resume after restarting the app."
+      },
+      {
+        "title": "Command-based AI",
+        "body": "Separated customer tasks from the workflows that schedule them, using command-based execution and JSON-driven data to make new supermarket behaviors easier to add."
+      },
+      {
+        "title": "Shared gameplay across scenes",
+        "body": "Reused one gameplay core across 10 additive Unity environments and built scene-specific Timeline cutscenes."
+      },
+      {
+        "title": "Specialized vehicles",
+        "body": "Adapted RCC controls for cranes, fire trucks, ambulances, forklifts, and extractors."
+      }
+    ],
+    "flow": [
+      "Customer takes a task",
+      "Queue and basket state persist",
+      "Customer resumes after restart"
+    ],
+    "facts": [
+      "10 additive environments",
+      "Queue and basket state restored"
+    ],
+    "stack": [
+      "Unity",
+      "C#",
+      "AI task queues",
+      "JSON",
+      "Additive scenes",
+      "RCC",
+      "Timeline"
+    ],
+    "image": "/project-images/Emergency_Ops.png",
+    "alt": "Emergency Ops iOS game artwork",
+    "proof": "https://apps.apple.com/uy/app/emergency-ops-drive-to-rescue/id6748608256",
+    "proofLabel": "View App Store listing",
+    "cardProof": "Built customer AI that restores checkout queues and basket contents after a restart.",
+    "outcome": "Checkout queue positions and basket contents survive a restart."
+  },
+  {
+    "slug": "animalia",
+    "name": "Animalia",
+    "platform": "PC",
+    "kind": "Networking · UI and onboarding",
+    "role": "Multiplayer, UI, and tutorial development",
+    "studio": "Crosshair Technology / RIFT Games",
+    "tagline": "From learning the first turn to playing online.",
+    "intro": "I built the Photon Fusion multiplayer architecture, game UI, and interactive tutorial for a PC collectible card game.",
+    "overview": "The project used an existing card-game framework. The UI and tutorial needed to work with its gameplay state while multiplayer players saw consistent updates.",
+    "engineering": [
+      {
+        "title": "Multiplayer architecture",
+        "body": "Built the Photon Fusion multiplayer layer and integrated it with the existing card-game framework."
+      },
+      {
+        "title": "Gameplay UI and onboarding",
+        "body": "Built the UI and interactive tutorial. Connected the framework, UI, and network state using Zenject and UniRx."
+      },
+      {
+        "title": "Dedicated-server and service integration",
+        "body": "Worked with Unity Multiplay dedicated servers, PlayFab, SQL, and Addressables."
+      }
+    ],
+    "flow": [
+      "Card framework updates gameplay",
+      "Fusion shares game state",
+      "UI reflects the updated match"
+    ],
+    "facts": [
+      "Photon Fusion multiplayer",
+      "Interactive gameplay tutorial"
+    ],
+    "stack": [
+      "Unity",
+      "C#",
+      "Photon Fusion",
+      "Zenject",
+      "UniRx",
+      "Unity Multiplay",
+      "PlayFab",
+      "Addressables"
+    ],
+    "image": "/project-images/Animalia.PNG",
+    "alt": "Animalia collectible card game artwork",
+    "video": "/videos/Animalia.mp4",
+    "proof": "https://animalia.games/",
+    "proofLabel": "View official game site",
+    "cardProof": "Built Photon Fusion networking, the game UI, and the interactive tutorial.",
+    "outcome": "A playable multiplayer layer and interactive onboarding integrated with an existing card-game framework."
+  },
+  {
+    "slug": "skid-rush",
+    "name": "Skid Rush - Car Race",
+    "platform": "iOS",
+    "kind": "Physics · Racing systems",
+    "role": "Driving, AI, and progression development",
+    "tagline": "Five race modes built around one drift controller.",
+    "intro": "I built the driving and drift controller from scratch, implemented simulated opponents, and developed procedural road and progression systems for an iOS racing game.",
+    "overview": "The driving needed to support different rule sets and both endless and level-based progression without creating separate scene objects for every level.",
+    "engineering": [
+      {
+        "title": "Custom driving and drift",
+        "body": "Built the vehicle controller and drift mechanics from scratch and implemented AI rivals for simulated multiplayer."
+      },
+      {
+        "title": "Five distinct rule sets",
+        "body": "Developed One Lane, Two Lane, Time Bomb, Speed Test, and AI Multiplayer modes."
+      },
+      {
+        "title": "Procedural roads and progression",
+        "body": "Built road generation and weighted spawning for obstacles and power-ups. Defined progression for up to 1,000 levels in C# data rather than via separate scene objects."
+      }
+    ],
+    "flow": [
+      "Mode selects the rule set",
+      "Road and obstacles generate at runtime",
+      "C# data drives progression"
+    ],
+    "facts": [
+      "5 playable modes",
+      "Up to 1,000 data-defined levels"
+    ],
+    "stack": [
+      "Unity",
+      "C#",
+      "Vehicle physics",
+      "Opponent AI",
+      "Procedural generation"
+    ],
+    "image": "/project-images/SkidRush.png",
+    "alt": "Skid Rush racing game artwork",
+    "proof": "https://apps.apple.com/us/app/skid-rush-car-race/id6748746985",
+    "proofLabel": "View App Store listing",
+    "cardProof": "Built the drift controller, AI opponents, and procedural roads from scratch.",
+    "outcome": "One drift controller supports five race modes and up to 1,000 data-defined levels."
+  }
+]
