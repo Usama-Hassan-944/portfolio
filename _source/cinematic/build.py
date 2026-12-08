@@ -201,7 +201,7 @@ body=f'''<div class="wide subpage expertise-page">
 <p>{local('engineering/','See what I built in Engineering →','accent')}</p>
 </div>
 <div class="tech-legend"><p><strong>Core expertise</strong> · Skills I rely on across my work.</p><p><strong>Production experience</strong> · Tools and methods used on projects.</p><p><strong>Additional familiarity</strong> · Prototype, coursework or limited hands-on use.</p></div>
-<form class="tech-controls" aria-label="Filter technical expertise" hidden><label for="tech-search">Search technologies<input type="search" id="tech-search" placeholder="Try Photon, Firebase or WebGL" autocomplete="off"></label><label for="tech-level">Experience<select id="tech-level"><option value="">All experience</option>{options}</select></label><button class="button" type="reset">Clear filters</button><p class="tech-count" role="status">{total_skills} entries</p></form>
+<form class="tech-controls" aria-label="Filter technical expertise" hidden><label for="tech-search">Search technologies<input type="search" id="tech-search" placeholder="Try Photon, Firebase or WebGL" autocomplete="off"></label><label for="tech-level"><span id="tech-level-label">Experience</span><select id="tech-level" aria-labelledby="tech-level-label"><option value="">All experience</option>{options}</select></label><button class="button" type="reset">Clear filters</button><p class="tech-count" role="status">{total_skills} entries</p></form>
 <nav class="tech-navigation" aria-labelledby="tech-jump-title"><details><summary id="tech-jump-title">Jump to a category</summary><ul>{"".join(jumps)}</ul></details></nav>
 <p class="tech-empty" hidden>No matches. Try another term or clear the filters.</p>
 {"".join(groups)}
