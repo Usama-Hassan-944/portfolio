@@ -1,0 +1,35 @@
+{
+  "platforms": ["Android", "iOS", "PC", "WebGL", "Meta Quest"],
+  "sections": [
+    {
+      "title": "Unity & Software Engineering",
+      "aliases": ["Core Development", "Software Architecture", "Additional Unity Systems and Production Tools"],
+      "primary": "Unity is my main engine and C# is my primary professional language.",
+      "skills": ["Unity", "C#", "OOP", "Design patterns", "Modular architecture", "Zenject", "UniRx", "Addressables", "ScriptableObjects", "Additive scenes"],
+      "supporting": ["C++", "Python"]
+    },
+    {
+      "title": "Gameplay, Physics & AI",
+      "aliases": ["Gameplay & Physics", "AI & Simulation"],
+      "skills": ["Custom controllers", "Physics systems", "Combat", "NavMesh", "State machines", "Procedural generation", "Simulation", "Runtime mesh generation"]
+    },
+    {
+      "title": "Multiplayer & Networking",
+      "skills": ["Photon Fusion", "PUN 2", "Fusion Voice", "Netcode for GameObjects", "State synchronization", "Matchmaking", "Dedicated servers", "Unity Multiplay", "AWS GameLift"]
+    },
+    {
+      "title": "XR & Spatial Computing",
+      "skills": ["Meta XR SDK", "MRUK", "Spatial anchors", "Meta Avatars", "Hand tracking", "Co-located multiplayer", "OpenXR", "AR Foundation"]
+    },
+    {
+      "title": "SDKs, Backend & Platform Services",
+      "aliases": ["Backend & Cloud Infrastructure", "Firebase Ecosystem", "Monetization & Commercial SDKs", "Platform Services & Social Integration", "Live Operations"],
+      "skills": ["Firebase", "PlayFab", "AWS", "SQL", "REST APIs", "AppLovin MAX", "AdMob", "LevelPlay", "Unity IAP", "Google Play Games Services", "Apple Game Center", "Meta Socials"]
+    },
+    {
+      "title": "Production, Optimization & Publishing",
+      "aliases": ["Publishing & Distribution", "UI & UX Implementation", "Lighting & Presentation", "Optimization & Development Workflow"],
+      "skills": ["Unity Profiler", "Memory Profiler", "Frame Debugger", "Mobile optimization", "Timeline", "Cinemachine", "Rendering pipelines", "Git", "Google Play Console", "App Store Connect", "TestFlight"]
+    }
+  ]
+}

@@ -1,164 +1,176 @@
 [
   {
-    "title": "Gameplay & physics",
-    "description": "How a player’s input becomes a movement, a throw or a path through the world.",
+    "key": "Gameplay",
+    "title": "Gameplay & Physics",
+    "description": "Player-facing mechanics, from responsive driving to throwing and drawing.",
     "entries": [
       {
         "slug": "skid-rush",
-        "proof": "Built the drift controller from scratch, then carried it across five modes with distinct driving rules."
+        "title": "One drift controller, five modes",
+        "problem": "The same driving controls needed to work across five modes with different rules.",
+        "ownership": "Built the car controller and drift mechanics from scratch, and implemented the five modes.",
+        "approach": "Used the same driving mechanics across separate rulesets and added computer-controlled rivals for the simulated multiplayer mode."
       },
       {
         "slug": "nexus-arcade",
-        "proof": "Built a physics-based bowling controller around the ball grab, throw and lane.",
+        "title": "A physical bowling throw in mixed reality",
+        "problem": "The lane needed a grab-and-throw interaction that gave players control over the ball.",
+        "ownership": "Built the physics-based bowling ball controller.",
+        "approach": "Implemented ball handling and throw physics; the gameplay clip shows pickup, release and reset.",
         "anchor": "bowling-throw-reset"
       },
       {
         "slug": "ball-bash",
-        "proof": "Co-developed touch drawing that creates runtime meshes to steer or block physics-driven balls."
+        "title": "Drawing paths for moving balls",
+        "problem": "Player-drawn marks needed to change how moving balls traveled through a level.",
+        "ownership": "Co-developed the drawing mechanic and worked on ball and obstacle interactions.",
+        "approach": "Generated meshes at runtime from touch input so players could block, open or redirect paths."
       }
     ],
     "filter": "Gameplay"
   },
   {
-    "title": "Multiplayer & network state",
-    "description": "What must stay consistent between players, from getting into the room to playing the next turn.",
+    "key": "Multiplayer",
+    "title": "Multiplayer & Spatial Systems",
+    "description": "Keep players in sync across networked sessions and different physical spaces.",
     "entries": [
       {
-        "slug": "animalia",
-        "proof": "Built the Photon Fusion multiplayer architecture and connected it to the customized card-game framework and game UI.",
-        "anchor": "animalia-match-interface"
+        "slug": "nexus-arcade",
+        "title": "One session across different rooms",
+        "problem": "Players in a shared game may be side by side or in rooms with different physical layouts.",
+        "ownership": "Implemented how each client represents players, plus walk-through booths that switch between mixed and virtual reality.",
+        "approach": "Each client prioritizes its own player’s physical placement and represents other players through Photon Fusion. When a player enters a booth, others see the change in that player’s representation."
       },
       {
-        "slug": "texas-holdem",
-        "proof": "Co-developed turn-based betting and worked on live table synchronization, rooms and sessions for up to six players."
+        "slug": "animalia",
+        "title": "A multiplayer layer for an existing card game",
+        "problem": "An existing card-game framework, interface and multiplayer session needed to stay in step.",
+        "ownership": "Built the Photon Fusion multiplayer architecture and the game UI.",
+        "approach": "Integrated the customized card-game framework with gameplay, the interface and synchronized network state.",
+        "anchor": "animalia-match-interface"
       }
     ],
-    "filter": "Multiplayer"
+    "filter": "Multiplayer",
+    "aliases": [
+      "Mixed reality"
+    ]
   },
   {
-    "title": "AI & simulation",
-    "description": "Agents that navigate, make decisions or recover usable state after interruption.",
+    "key": "AI",
+    "title": "AI & Simulation",
+    "description": "Agents that navigate, make decisions and resume meaningful work after an interruption.",
     "entries": [
       {
         "slug": "emergency-ops",
-        "proof": "Restored checkout positions and basket contents after a restart so customers could resume the supermarket simulation."
+        "title": "A checkout queue that survives a restart",
+        "problem": "Closing the game could interrupt customers who had already collected items or joined a checkout queue.",
+        "ownership": "Built the supermarket simulation and the customer AI persistence.",
+        "approach": "Saved customers’ queue positions and basket contents so the simulation could restore them after restart."
       },
       {
         "slug": "maze",
-        "proof": "Built enemy behaviors using state machines, NavMesh, proximity and line-of-sight detection.",
+        "title": "Enemies that detect and pursue differently",
+        "problem": "Not every enemy should react to the player under the same conditions.",
+        "ownership": "Built the enemy AI.",
+        "approach": "Used state machines and NavMesh navigation to support proximity-based pursuit and radar/line-of-sight detection.",
         "anchor": "maze-encounter"
       },
       {
         "slug": "twet",
-        "proof": "Built turn-based decision-making for AI players in mixed human and AI teams."
+        "title": "AI teammates for a turn-based game",
+        "problem": "Teams needed to accommodate different combinations of human and AI players.",
+        "ownership": "Designed and built AI decision-making for the multiplayer strategy game.",
+        "approach": "Supported AI players that could take turns alongside humans and play in mixed team compositions."
       }
     ],
     "filter": "AI"
   },
   {
-    "title": "Mixed reality & spatial interaction",
-    "description": "Physical-room context can shape gameplay without requiring everyone to play in the same space.",
+    "key": "Procedural",
+    "title": "Architecture & Game Systems",
+    "description": "Structure gameplay so that new scenes, rules and progression can build on existing systems.",
     "entries": [
-      {
-        "slug": "nexus-arcade",
-        "proof": "Built walk-through MR/VR shooting booths, client-relative multiplayer representation and room-aware animal navigation using room data and NavMesh."
-      }
-    ],
-    "filter": "Mixed reality"
-  },
-  {
-    "title": "Procedural & data-driven systems",
-    "description": "Separate progression and content from fixed level objects and duplicate scenes.",
-    "entries": [
-      {
-        "slug": "skid-rush",
-        "proof": "Built procedural road generation, weighted spawning and C# data-driven progression for up to 1,000 levels."
-      },
       {
         "slug": "emergency-ops",
-        "proof": "Built command-based tasks and JSON-driven workflows, and shared one core across 10 additive Unity scenes."
+        "title": "One gameplay core across ten environments",
+        "problem": "Multiple environments needed supermarket systems without duplicating the simulation or rewriting the customer loop for each feature.",
+        "ownership": "Designed the command-based tasks and managed the shared gameplay core across 10 environments.",
+        "approach": "Used JSON-driven workflows for new customer tasks and Unity’s additive scene loading to reuse the core."
+      },
+      {
+        "slug": "skid-rush",
+        "title": "Progression driven by data, not scene objects",
+        "problem": "Endless and level-based play needed variation without a separate scene object for every level.",
+        "ownership": "Built procedural roads, weighted spawning and progression across both formats.",
+        "approach": "Used C# data to support up to 1,000 levels and weighted spawning to place obstacles and pickups."
       }
     ],
     "filter": "Procedural"
   },
   {
-    "title": "Online services & live operations",
-    "description": "Live events, persistent progress and social features that extend beyond an individual session.",
+    "key": "Live services",
+    "title": "Backend & Live Operations",
+    "description": "Online events, player data and persistent sessions that connect gameplay between visits.",
     "entries": [
       {
         "slug": "thunder-horse-racing",
-        "proof": "Built events and championships across four multiplayer modes and worked on AWS-backed services, persistent progression and online UI."
+        "title": "Live competition across four modes",
+        "problem": "Four multiplayer modes needed tutorials and live competition.",
+        "ownership": "Built the mode tutorials, live events and championships; contributed to online UI and backend integration.",
+        "approach": "Worked with AWS-backed services, server hosting, game state and persistent progression, and integrated Firebase in-app notifications."
       },
       {
         "slug": "nexus-arcade",
-        "proof": "Built six-round championship updates and global score features, along with in-game Meta invitations and messaging.",
+        "title": "A championship that updates during play",
+        "problem": "A six-round competition needed to track objectives, player stats and high scorers by round.",
+        "ownership": "Built the live multiplayer championship, statistics tracking and score updates.",
+        "approach": "Updated event and per-round worldwide high-scorer information at runtime and rewarded the player landing the final objective hit.",
         "anchor": "championship-results"
       },
       {
         "slug": "can-you-retire",
-        "proof": "Adapted Firebase authentication and persistence for WebGL, supporting admin/player roles and private browser sessions."
+        "title": "Private multiplayer rooms that remember a session",
+        "problem": "A WebGL board game for up to six players needed private invitations, account roles and persistent sessions.",
+        "ownership": "Built the room and session flow, authentication and persistence.",
+        "approach": "Used invite codes for private rooms and adapted Firebase authentication and data storage for Unity WebGL."
       }
     ],
     "filter": "Live services"
   },
   {
-    "title": "UI, UX implementation & onboarding",
-    "description": "Put gameplay rules and network state within reach through interfaces and interactive instruction.",
+    "key": "Presentation",
+    "title": "Presentation & Performance",
+    "description": "Help players read and learn a game while keeping its scenes and systems practical to run.",
     "entries": [
       {
         "slug": "animalia",
-        "proof": "Developed the complete game UI and interactive tutorial around the existing CCG framework."
+        "title": "An interface that teaches the game",
+        "problem": "Players needed to learn the existing card-game rules within the game itself.",
+        "ownership": "Built the complete game UI and interactive tutorial.",
+        "approach": "Integrated the interface and playable tutorial with the existing card-game framework rather than building a separate ruleset.",
+        "anchor": "animalia-match-interface"
       },
-      {
-        "slug": "nexus-arcade",
-        "proof": "Built contextual Shooting Arena landing pages and interactive Boxing lessons with sound feedback and multiple trainer difficulties."
-      }
-    ]
-  },
-  {
-    "title": "Lighting & environment setup",
-    "description": "Light scenes while keeping the gameplay and its reusable systems separate.",
-    "entries": [
       {
         "slug": "emergency-ops",
-        "proof": "Set up environment lighting for the simulation while using a shared gameplay core across the game’s additive scenes."
+        "title": "Distinct presentation for shared gameplay",
+        "problem": "Each environment needed its own presentation while sharing the simulation.",
+        "ownership": "Set up environment lighting and created scene-specific cutscenes.",
+        "approach": "Used Unity Timeline for the cutscenes while keeping gameplay in the shared core across additive environments."
       },
       {
         "slug": "maze",
-        "proof": "Handled lighting in the game’s maze environments."
+        "title": "Physics-driven movement with game-ready presentation",
+        "problem": "The maze’s physics-driven character still needed animation, readable environments and runtime performance work.",
+        "ownership": "Built the player controller, integrated animation, handled lighting and worked on optimization.",
+        "approach": "Customized PuppetMaster for the player and integrated animation with the gameplay; environment lighting and performance were separate parts of my work.",
+        "anchor": "maze-encounter"
       }
-    ]
-  },
-  {
-    "title": "Timeline, cinematics & animation",
-    "description": "Integrate scene-specific sequences and animation with interactive gameplay.",
-    "entries": [
-      {
-        "slug": "emergency-ops",
-        "proof": "Created scene-specific cutscenes with Unity Timeline rather than treating them as one shared sequence."
-      },
-      {
-        "slug": "maze",
-        "proof": "Integrated animation with gameplay alongside an inventory, power-ups and a physics-driven player controller."
-      }
-    ]
-  },
-  {
-    "title": "Optimization & stability",
-    "description": "Improve runtime behavior without claiming benchmarks that weren’t recorded.",
-    "entries": [
-      {
-        "slug": "thunder-horse-racing",
-        "proof": "Optimized racing AI and opponent behavior."
-      },
-      {
-        "slug": "maze",
-        "proof": "Handled performance optimization as well as lighting and gameplay integration."
-      },
-      {
-        "slug": "rock-paper-scissors-io",
-        "proof": "Worked on stability and runtime optimization for the mobile game."
-      }
+    ],
+    "aliases": [
+      "UI, UX implementation & onboarding",
+      "Lighting & environment setup",
+      "Timeline, cinematics & animation",
+      "Optimization & stability"
     ]
   }
 ]

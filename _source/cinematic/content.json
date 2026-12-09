@@ -110,7 +110,8 @@
         "Live services"
       ],
       "image": "media/emergency-ops.webp",
-      "external": "https://apps.apple.com/uy/app/emergency-ops-drive-to-rescue/id6748608256",
+      "external": "https://apps.apple.com/uy/app/firetruck-ops-rescue-game/id6748608256",
+      "storeListing": "FireTruck Ops: Rescue Game",
       "externalLabel": "App Store",
       "flow": [
         "Customers collect items and queue at checkout",
@@ -156,7 +157,8 @@
         "Procedural"
       ],
       "image": "media/skid-rush.webp",
-      "external": "https://apps.apple.com/us/app/skid-rush-car-race/id6748746985",
+      "external": "https://apps.apple.com/us/app/car-driving-sim-3d-open-world/id6748746985",
+      "storeListing": "Car Driving Sim 3D: Open World",
       "externalLabel": "App Store",
       "context": "An iOS arcade racer with five modes: One Lane, Two Lane, Time Bomb, Speed Test and AI Multiplayer. AI Multiplayer is simulated competition against AI rivals, not an online multiplayer mode.",
       "challenges": [
@@ -551,6 +553,6 @@
   "github": "https://github.com/Usama-Hassan-944",
   "bio": [
     "I’m a Unity and C# game developer with 4+ years of professional experience across Meta Quest, PC, mobile and WebGL. My work spans shipped games and prototypes: from building three modes for a mixed-reality arcade to getting a multiplayer card game’s UI, networking and onboarding to work together.",
-    "I like solving problems players can feel. I’ve built bowling lanes that get assigned and synchronized as people join a shared room, supermarket customers that pick up where they left off after a restart, and drifting controls that hold up across five different modes. I’m open to remote roles and international relocation."
+    "I like solving problems players can feel. I’ve built bowling lanes that get assigned and synchronized as people join a shared room, supermarket customers that pick up where they left off after a restart, and drifting controls that hold up across five different modes."
   ]
 }
