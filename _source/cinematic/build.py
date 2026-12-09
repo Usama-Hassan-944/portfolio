@@ -1,6 +1,6 @@
 from pathlib import Path
 from html import escape
-import json, re, os
+import json, re
 from urllib.parse import quote
 root=Path(__file__).resolve().parent
 site=(root.parent.parent if root.parent.name=='_source' else root/'site')
@@ -15,19 +15,11 @@ projects=data['projects']; catalog={p['slug']:p for p in projects}
 base='/portfolio/'
 origin='https://usama-hassan-944.github.io'
 resume='resume/Usama%20Resume.pdf'
-legacy='Usama-Hassan-944/portfolio-legacy'
-revision='133bc75843fbfe0722748273f92eabb5ec53e592'
-legacy_video={'animalia':'Animalia','maze':'Maze','ball-bash':'BallBash','can-you-retire':'CanYouRetire','texas-holdem':'TexasHoldem','ophelia':'Ophelia'}
 def sources(p):
     if p['slug']=='nexus-arcade':
         silent=media.get('nexus') or next(iter(media.get('features',{}).get('nexus-arcade',[])),{})
         return [url(silent['src'])] if silent.get('src') else []
-    if os.getenv('PORTFOLIO_LOCAL_MEDIA')=='1':
-        return [url(p['video'])]
-    name=legacy_video[p['slug']]+'.mp4'
-    raw=f'https://raw.githubusercontent.com/{legacy}/{revision}/public/videos/{name}'
-    if p['slug'] not in {'ball-bash','texas-holdem'}:return [raw]
-    return [f'https://cdn.jsdelivr.net/gh/{legacy}@{revision}/public/videos/{name}',raw]
+    return [url(p['video'])] if p.get('video') else []
 cats={'Gameplay':('Gameplay & physics','Controls, interactions and game feel built around how players move and act.'),'Multiplayer':('Multiplayer & networking','Shared gameplay state, room flow and online and co-located interactions.'),'AI':('AI & simulation','Opponent behaviors, decision-making, navigation and persistent simulations.'),'Mixed reality':('Mixed reality & XR','Spatial gameplay that moves between the physical room and virtual spaces.'),'Procedural':('Procedural & data-driven systems','Generation and progression designed to support variation without duplicating scenes.'),'Live services':('Backend & live services','Events, player data, service integrations and persistent game state.')}
 def e(s): return escape(str(s or ''),quote=True)
 def url(s=''): return base+s
